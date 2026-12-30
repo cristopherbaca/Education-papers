@@ -1,0 +1,1202 @@
+PENDING PAPERS (133)
+Relevant papers with no free, legal full text found as of 2026-12-29.
+Checked: OpenAlex and Semantic Scholar open-access records, PubMed Central, ERIC, arXiv, OSF, HAL, Figshare
+and a set of author/lab websites. A library login, interlibrary loan or an email to the author may work.
+
+[1] A deficit in the ability to form new human memories without sleep
+    Authors:  Seung-Schik Yoo, Peter T. Hu, Ninad Gujar, Ferenc Andras Jolesz, Matthew P. Walker
+    Year:     2007
+    Venue:    Nature Neuroscience
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1038/nn1851
+    Link:     https://doi.org/10.1038/nn1851
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[2] A Neural Substrate of Prediction and Reward
+    Authors:  Wolfram Schultz, Peter Dayan, P. Read Montague
+    Year:     1997
+    Venue:    Science
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1126/science.275.5306.1593
+    Link:     https://doi.org/10.1126/science.275.5306.1593
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[3] Changes in grey matter induced by training
+    Authors:  Bogdan Draganski, Christian Gaser, Volker Busch, Gerhard Robert Schuierer, Ulrich Bogdahn, Arne May
+    Year:     2004
+    Venue:    Nature
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1038/427311a
+    Link:     https://doi.org/10.1038/427311a
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[4] Neuroscience and education: myths and messages
+    Authors:  Paul A. Howard-Jones
+    Year:     2014
+    Venue:    Nature reviews. Neuroscience
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1038/nrn3817
+    Link:     https://doi.org/10.1038/nrn3817
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[5] Offline memory consolidation during waking rest
+    Authors:  Erin J. Wamsley
+    Year:     2022
+    Venue:    Nature Reviews Psychology
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1038/s44159-022-00072-w
+    Link:     https://doi.org/10.1038/s44159-022-00072-w
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[6] Schemas and Memory Consolidation
+    Authors:  Dorothy Tse, Rosamund Fay Langston, Masaki Kakeyama, Ingrid Bethus, Patrick A. Spooner, Emma R. Wood, Menno P. Witter, Richard G. M. Morris
+    Year:     2007
+    Venue:    Science
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1126/science.1135935
+    Link:     https://doi.org/10.1126/science.1135935
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[7] Sleep inspires insight
+    Authors:  Ullrich Wagner, Steffen Gais, Hilde Haider, Rolf Verleger, Jan Born
+    Year:     2004
+    Venue:    Nature
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1038/nature02223
+    Link:     https://doi.org/10.1038/nature02223
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[8] The beneficial role of memory reactivation for language learning during sleep: A review
+    Authors:  Thomas Schreiner, Björn Rasch
+    Year:     2016
+    Venue:    Brain and Language
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1016/j.bandl.2016.02.005
+    Link:     https://doi.org/10.1016/j.bandl.2016.02.005
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[9] The memory function of sleep
+    Authors:  Susanne Diekelmann, Jan Born
+    Year:     2010
+    Venue:    Nature reviews. Neuroscience
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1038/nrn2762
+    Link:     https://doi.org/10.1038/nrn2762
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[10] What Learning Systems do Intelligent Agents Need? Complementary Learning Systems Theory Updated
+    Authors:  Dharshan Kumaran, Demis Hassabis, James L. McClelland
+    Year:     2016
+    Venue:    Trends in Cognitive Sciences
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1016/j.tics.2016.05.004
+    Link:     https://doi.org/10.1016/j.tics.2016.05.004
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[11] Why there are complementary learning systems in the hippocampus and neocortex: Insights from the successes and failures of connectionist models of learning and memory
+    Authors:  James L. McClelland, Bruce L. McNaughton, Randall C. O’Reilly
+    Year:     1995
+    Venue:    Psychological Review
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1037/0033-295x.102.3.419
+    Link:     https://doi.org/10.1037/0033-295x.102.3.419
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[12] Working memory: looking back and looking forward
+    Authors:  Alan Baddeley
+    Year:     2003
+    Venue:    Nature reviews. Neuroscience
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1038/nrn1201
+    Link:     https://doi.org/10.1038/nrn1201
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[13] Working Memory: Theories, Models, and Controversies
+    Authors:  Alan Baddeley
+    Year:     2011
+    Venue:    Annual Review of Psychology
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1146/annurev-psych-120710-100422
+    Link:     https://doi.org/10.1146/annurev-psych-120710-100422
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[14] A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation
+    Authors:  Edward L. Deci, Richard Koestner, Richard M. Ryan
+    Year:     1999
+    Venue:    Psychological Bulletin
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/0033-2909.125.6.627
+    Link:     https://doi.org/10.1037/0033-2909.125.6.627
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[15] A Meta-Analytic Review of the Benefit of Spacing out Retrieval Practice Episodes on Retention
+    Authors:  Alice Latimier, Hugo Peyre, Franck Ramus
+    Year:     2020
+    Venue:    Educational Psychology Review
+    Category: 02_Cognitive_Science
+    DOI:      10.1007/s10648-020-09572-8
+    Link:     https://doi.org/10.1007/s10648-020-09572-8
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[16] A Stochastic Shortest Path Algorithm for Optimizing Spaced Repetition Scheduling
+    Authors:  Junyao Ye, Jingyong Su, Yilong Cao
+    Year:     2022
+    Venue:    ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+    Category: 02_Cognitive_Science
+    DOI:      10.1145/3534678.3539081
+    Link:     https://doi.org/10.1145/3534678.3539081
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[17] Categorization and Representation of Physics Problems by Experts and Novices
+    Authors:  Michelene T. H. Chi, Paul J. Feltovich, Robert A. Glaser
+    Year:     1981
+    Venue:    Cognitive Science
+    Category: 02_Cognitive_Science
+    DOI:      10.1207/s15516709cog0502_2
+    Link:     https://doi.org/10.1207/s15516709cog0502_2
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[18] Cognitive Load During Problem Solving: Effects on Learning
+    Authors:  John Sweller
+    Year:     1988
+    Venue:    Cognitive Science
+    Category: 02_Cognitive_Science
+    DOI:      10.1207/s15516709cog1202_4
+    Link:     https://doi.org/10.1207/s15516709cog1202_4
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[19] Deliberate Practice and Performance in Music, Games, Sports, Education, and Professions: A Meta-Analysis
+    Authors:  Brooke Noel Macnamara, David Zachary Hambrick, Frederick Louis Oswald
+    Year:     2014
+    Venue:    Psychological Science
+    Category: 02_Cognitive_Science
+    DOI:      10.1177/0956797614535810
+    Link:     https://doi.org/10.1177/0956797614535810
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[20] Dual coding theory and education
+    Authors:  James Matthew Clark, Allan Paivio
+    Year:     1991
+    Venue:    Educational Psychology Review
+    Category: 02_Cognitive_Science
+    DOI:      10.1007/bf01320076
+    Link:     https://doi.org/10.1007/bf01320076
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[21] Elaborative interrogation facilitates acquisition of confusing facts
+    Authors:  Michael G. Pressley, Sonya Symons, Mark A. McDaniel, Barbara L. Snyder, et al
+    Year:     1988
+    Venue:    Journal of Educational Psychology
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/0022-0663.80.3.268
+    Link:     https://doi.org/10.1037/0022-0663.80.3.268
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[22] Eliciting Self-Explanations Improves Understanding
+    Authors:  Michelene T. H. Chi, Nicholas De Leeuw, Mei-Hung Chiu, Christian Lavancher
+    Year:     1994
+    Venue:    Cognitive Science
+    Category: 02_Cognitive_Science
+    DOI:      10.1016/0364-0213(94)90016-7
+    Link:     https://doi.org/10.1016/0364-0213(94)90016-7
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[23] Errors committed with high confidence are hypercorrected
+    Authors:  Brady Butterfield, Janet Metcalfe
+    Year:     2001
+    Venue:    Journal of Experimental Psychology: Learning, Memory, and Cognition
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/0278-7393.27.6.1491
+    Link:     https://doi.org/10.1037/0278-7393.27.6.1491
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[24] Focus on Formative Feedback
+    Authors:  Valerie J. Shute
+    Year:     2008
+    Venue:    Review of Educational Research
+    Category: 02_Cognitive_Science
+    DOI:      10.3102/0034654307313795
+    Link:     https://doi.org/10.3102/0034654307313795
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[25] Google Effects on Memory: Cognitive Consequences of Having Information at Our Fingertips
+    Authors:  Betsy Sparrow, Jenny Liu, Daniel M. Wegner
+    Year:     2011
+    Venue:    Science
+    Category: 02_Cognitive_Science
+    DOI:      10.1126/science.1207745
+    Link:     https://doi.org/10.1126/science.1207745
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[26] Improving Students’ Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology
+    Authors:  John T. Dunlosky, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan, Daniel T. Willingham
+    Year:     2013
+    Venue:    Gothic.net
+    Category: 02_Cognitive_Science
+    DOI:      10.1177/1529100612453266
+    Link:     https://doi.org/10.1177/1529100612453266
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[27] Improving Students’ Long-Term Knowledge Retention Through Personalized Review
+    Authors:  Robert Lindsey, Jeff D. Shroyer, Harold Pashler, Michael Curtis Mozer
+    Year:     2014
+    Venue:    Psychological Science
+    Category: 02_Cognitive_Science
+    DOI:      10.1177/0956797613504302
+    Link:     https://doi.org/10.1177/0956797613504302
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[28] Inducing Self-Explanation: a Meta-Analysis
+    Authors:  Kiran Bisra, Qing Liu, John C. Nesbit, Farimah Salimi, Philip H. Winne
+    Year:     2018
+    Venue:    Educational Psychology Review
+    Category: 02_Cognitive_Science
+    DOI:      10.1007/s10648-018-9434-x
+    Link:     https://doi.org/10.1007/s10648-018-9434-x
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[29] Levels of processing versus transfer appropriate processing
+    Authors:  Catherine Morris, John D. Bransford, Jeffery J. Franks
+    Year:     1977
+    Venue:    Journal of Verbal Learning and Verbal Behavior
+    Category: 02_Cognitive_Science
+    DOI:      10.1016/s0022-5371(77)80016-9
+    Link:     https://doi.org/10.1016/s0022-5371(77)80016-9
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[30] Levels of processing: A framework for memory research
+    Authors:  Fergus I. M. Craik, Robert S. Lockhart
+    Year:     1972
+    Venue:    Journal of Verbal Learning and Verbal Behavior
+    Category: 02_Cognitive_Science
+    DOI:      10.1016/s0022-5371(72)80001-x
+    Link:     https://doi.org/10.1016/s0022-5371(72)80001-x
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[31] Metacognition About Practice Testing: a Review of Learners’ Beliefs, Monitoring, and Control of Test-Enhanced Learning
+    Authors:  Michelle L. Rivers
+    Year:     2020
+    Venue:    Educational Psychology Review
+    Category: 02_Cognitive_Science
+    DOI:      10.1007/s10648-020-09578-2
+    Link:     https://doi.org/10.1007/s10648-020-09578-2
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[32] Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry
+    Authors:  John H. Flavell
+    Year:     1979
+    Venue:    American Psychologist
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/0003-066x.34.10.906
+    Link:     https://doi.org/10.1037/0003-066x.34.10.906
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[33] Nine Ways to Reduce Cognitive Load in Multimedia Learning
+    Authors:  Richard E. Mayer, Roxana Moreno
+    Year:     2003
+    Venue:    Educational Psychologist
+    Category: 02_Cognitive_Science
+    DOI:      10.1207/s15326985ep3801_6
+    Link:     https://doi.org/10.1207/s15326985ep3801_6
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[34] Online Quizzes with Closed Questions in Formal Assessment: How Elaborate Feedback can Promote Learning
+    Authors:  Natalie Enders, Robert Gaschler, Veit Kubik
+    Year:     2020
+    Venue:    Psychology Learning & Teaching
+    Category: 02_Cognitive_Science
+    DOI:      10.1177/1475725720971205
+    Link:     https://doi.org/10.1177/1475725720971205
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[35] Practice tests, spaced practice, and successive relearning: Tips for classroom use and for guiding students’ learning
+    Authors:  John T. Dunlosky, Katherine A. Rawson
+    Year:     2015
+    Venue:    Scholarship of Teaching and Learning in Psychology
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/stl0000024
+    Link:     https://doi.org/10.1037/stl0000024
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[36] Putting evidence-based claims to the test: A multi-site classroom study of retrieval practice and spaced practice
+    Authors:  Regan A. R. Gurung, Kathleen C. Burns
+    Year:     2019
+    Venue:    Applied Cognitive Psychology
+    Category: 02_Cognitive_Science
+    DOI:      10.1002/acp.3507
+    Link:     https://doi.org/10.1002/acp.3507
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[37] Rethinking the Use of Tests: A Meta-Analysis of Practice Testing
+    Authors:  Olusola Adesope, Dominic A. Trevisan, NarayanKripa Sundararajan
+    Year:     2017
+    Venue:    Review of Educational Research
+    Category: 02_Cognitive_Science
+    DOI:      10.3102/0034654316689306
+    Link:     https://doi.org/10.3102/0034654316689306
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[38] Similarity matters: A meta-analysis of interleaved learning and its moderators
+    Authors:  Matthias Brunmair, Tobias Richter
+    Year:     2019
+    Venue:    Psychological Bulletin
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/bul0000209
+    Link:     https://doi.org/10.1037/bul0000209
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[39] Spaced Repetition Promotes Efficient and Effective Learning: Policy Implications for Instruction
+    Authors:  Sean H. K. Kang
+    Year:     2016
+    Venue:    Policy Insights from the Behavioral and Brain Sciences
+    Category: 02_Cognitive_Science
+    DOI:      10.1177/2372732215624708
+    Link:     https://doi.org/10.1177/2372732215624708
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[40] Test format and corrective feedback modify the effect of testing on long-term retention
+    Authors:  Sean H. K. Kang, Kathleen B. McDermott, Henry Lederer Roediger III
+    Year:     2007
+    Venue:    The European Journal of Cognitive Psychology
+    Category: 02_Cognitive_Science
+    DOI:      10.1080/09541440601056620
+    Link:     https://doi.org/10.1080/09541440601056620
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[41] Testing (quizzing) boosts classroom learning: A systematic and meta-analytic review
+    Authors:  Chunliang Yang, Liang Luo, Miguel Angel Vadillo, Rongjun Yu, David R. Shanks
+    Year:     2021
+    Venue:    Psychological Bulletin
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/bul0000309
+    Link:     https://doi.org/10.1037/bul0000309
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[42] Testing the testing effect in the classroom
+    Authors:  Mark A. McDaniel, Janis L. Anderson, Mary H. Derbish, Nova Morrisette
+    Year:     2007
+    Venue:    The European Journal of Cognitive Psychology
+    Category: 02_Cognitive_Science
+    DOI:      10.1080/09541440701326154
+    Link:     https://doi.org/10.1080/09541440701326154
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[43] The Effect of Spaced Repetition on Learning and Knowledge Transfer in a Large Cohort of Practicing Physicians
+    Authors:  David Wm. Price, Ting Wang, Thomas R. O’Neill, Zachary J. Morgan, Prasad Chodavarapu, Andrew Bazemore, Lars E. Peterson, Warren P. Newton
+    Year:     2024
+    Venue:    Academic Medicine
+    Category: 02_Cognitive_Science
+    DOI:      10.1097/acm.0000000000005856
+    Link:     https://doi.org/10.1097/acm.0000000000005856
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[44] The effect of testing versus restudy on retention: A meta-analytic review of the testing effect
+    Authors:  Christopher A. Rowland
+    Year:     2014
+    Venue:    Psychological Bulletin
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/a0037559
+    Link:     https://doi.org/10.1037/a0037559
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[45] The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory
+    Authors:  Avraham N. Kluger, Angelo S. DeNisi
+    Year:     1996
+    Venue:    Psychological Bulletin
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/0033-2909.119.2.254
+    Link:     https://doi.org/10.1037/0033-2909.119.2.254
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[46] The Pen Is Mightier Than the Keyboard: Advantages of Longhand Over Laptop Note Taking
+    Authors:  Pam A. Mueller, Daniel M. Oppenheimer
+    Year:     2014
+    Venue:    Psychological Science
+    Category: 02_Cognitive_Science
+    DOI:      10.1177/0956797614524581
+    Link:     https://doi.org/10.1177/0956797614524581
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[47] The Power of Feedback
+    Authors:  John A. C. Hattie, Helen S. Timperley
+    Year:     2007
+    Venue:    Review of Educational Research
+    Category: 02_Cognitive_Science
+    DOI:      10.3102/003465430298487
+    Link:     https://doi.org/10.3102/003465430298487
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[48] The pretesting effect: Do unsuccessful retrieval attempts enhance learning?
+    Authors:  Lindsey Engle Richland, Nate Kornell, Liche Sean Kao
+    Year:     2009
+    Venue:    Journal of Experimental Psychology: Applied
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/a0016496
+    Link:     https://doi.org/10.1037/a0016496
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[49] The role of deliberate practice in the acquisition of expert performance
+    Authors:  Karl Anders Ericsson, Ralf Thomas Krampe, Clemens Tesch-Römer
+    Year:     1993
+    Venue:    Psychological Review
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/0033-295x.100.3.363
+    Link:     https://doi.org/10.1037/0033-295x.100.3.363
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[50] The shuffling of mathematics problems improves learning
+    Authors:  Doug Rohrer, Kelli Taylor
+    Year:     2007
+    Venue:    Instructional Science
+    Category: 02_Cognitive_Science
+    DOI:      10.1007/s11251-007-9015-8
+    Link:     https://doi.org/10.1007/s11251-007-9015-8
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[51] To What Extent and Under Which Circumstances Are Growth Mind-Sets Important to Academic Achievement? Two Meta-Analyses
+    Authors:  Victoria F. Sisk, Alexander P. Burgoyne, Jingze Sun, Jennifer L. Butler, Brooke Noel Macnamara
+    Year:     2018
+    Venue:    Psychological Science
+    Category: 02_Cognitive_Science
+    DOI:      10.1177/0956797617739704
+    Link:     https://doi.org/10.1177/0956797617739704
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[52] Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments
+    Authors:  Justin Kruger, David Alan Dunning
+    Year:     1999
+    Venue:    Journal of Personality and Social Psychology
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/0022-3514.77.6.1121
+    Link:     https://doi.org/10.1037/0022-3514.77.6.1121
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[53] Becoming a Self-Regulated Learner: An Overview
+    Authors:  Barry J. Zimmerman
+    Year:     2002
+    Venue:    Theory Into Practice
+    Category: 03_Learning_Sciences
+    DOI:      10.1207/s15430421tip4102_2
+    Link:     https://doi.org/10.1207/s15430421tip4102_2
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[54] Eight Ways to Promote Generative Learning
+    Authors:  Logan Fiorella, Richard E. Mayer
+    Year:     2015
+    Venue:    Educational Psychology Review
+    Category: 03_Learning_Sciences
+    DOI:      10.1007/s10648-015-9348-9
+    Link:     https://doi.org/10.1007/s10648-015-9348-9
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[55] Expecting to teach enhances learning and organization of knowledge in free recall of text passages
+    Authors:  John F. Nestojko, Dung C. Bui, Nate Kornell, Elizabeth Ligon Bjork
+    Year:     2014
+    Venue:    Memory & Cognition
+    Category: 03_Learning_Sciences
+    DOI:      10.3758/s13421-014-0416-z
+    Link:     https://doi.org/10.3758/s13421-014-0416-z
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[56] Force concept inventory
+    Authors:  David Hestenes, Malcolm Wells, Gregg Swackhamer
+    Year:     1992
+    Venue:    The Physics Teacher
+    Category: 03_Learning_Sciences
+    DOI:      10.1119/1.2343497
+    Link:     https://doi.org/10.1119/1.2343497
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[57] How to make failure productive: Fostering learning from errors through elaboration prompts
+    Authors:  Katharina Loibl, Timo Leuders
+    Year:     2019
+    Venue:    Learning and Instruction
+    Category: 03_Learning_Sciences
+    DOI:      10.1016/j.learninstruc.2019.03.002
+    Link:     https://doi.org/10.1016/j.learninstruc.2019.03.002
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[58] Improved Learning in a Large-Enrollment Physics Class
+    Authors:  Louis Deslauriers, Ellen Schelew, Carl Wieman
+    Year:     2011
+    Venue:    Science
+    Category: 03_Learning_Sciences
+    DOI:      10.1126/science.1201783
+    Link:     https://doi.org/10.1126/science.1201783
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[59] Interactive-engagement versus traditional methods: A six-thousand-student survey of mechanics test data for introductory physics courses
+    Authors:  R. R. Hake
+    Year:     1998
+    Venue:    American Journal of Physics
+    Category: 03_Learning_Sciences
+    DOI:      10.1119/1.18809
+    Link:     https://doi.org/10.1119/1.18809
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[60] Learning from Examples: Instructional Principles from the Worked Examples Research
+    Authors:  Robert K. Atkinson, Sharon J. Derry, Alexander Renkl, Donald William Wortham
+    Year:     2000
+    Venue:    Review of Educational Research
+    Category: 03_Learning_Sciences
+    DOI:      10.3102/00346543070002181
+    Link:     https://doi.org/10.3102/00346543070002181
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[61] Learning is Not a Spectator Sport
+    Authors:  Kenneth R. Koedinger, Jihee Kim, Julianna Zhuxin Jia, Elizabeth A. McLaughlin, Norman L. Bier
+    Year:     2015
+    Venue:    ACM Conference on Learning @ Scale (L@S)
+    Category: 03_Learning_Sciences
+    DOI:      10.1145/2724660.2724681
+    Link:     https://doi.org/10.1145/2724660.2724681
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[62] Peer Instruction: Ten years of experience and results
+    Authors:  Catherine H. Crouch, Eric Mazur
+    Year:     2001
+    Venue:    American Journal of Physics
+    Category: 03_Learning_Sciences
+    DOI:      10.1119/1.1374249
+    Link:     https://doi.org/10.1119/1.1374249
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[63] Problem-Based Learning: What and How Do Students Learn?
+    Authors:  Cindy E. Hmelo-Silver
+    Year:     2004
+    Venue:    Educational Psychology Review
+    Category: 03_Learning_Sciences
+    DOI:      10.1023/b:edpr.0000034022.16470.f3
+    Link:     https://doi.org/10.1023/b:edpr.0000034022.16470.f3
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[64] Problem-solving or Explicit Instruction: Which Should Go First When Element Interactivity Is High?
+    Authors:  Greg Ashman, Slava Kalyuga, John Sweller
+    Year:     2019
+    Venue:    Educational Psychology Review
+    Category: 03_Learning_Sciences
+    DOI:      10.1007/s10648-019-09500-5
+    Link:     https://doi.org/10.1007/s10648-019-09500-5
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[65] Productive Failure
+    Authors:  Manu Kapur
+    Year:     2008
+    Venue:    Cognition and Instruction
+    Category: 03_Learning_Sciences
+    DOI:      10.1080/07370000802212669
+    Link:     https://doi.org/10.1080/07370000802212669
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[66] Productive Failure in Learning Math
+    Authors:  Manu Kapur
+    Year:     2014
+    Venue:    Cognitive Science
+    Category: 03_Learning_Sciences
+    DOI:      10.1111/cogs.12107
+    Link:     https://doi.org/10.1111/cogs.12107
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[67] Promoting Interest and Performance in High School Science Classes
+    Authors:  Chris S. Hulleman, Judith M. Harackiewicz
+    Year:     2009
+    Venue:    Science
+    Category: 03_Learning_Sciences
+    DOI:      10.1126/science.1177067
+    Link:     https://doi.org/10.1126/science.1177067
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[68] Scaffolding and Achievement in Problem-Based and Inquiry Learning: A Response to Kirschner, Sweller, and Clark (2006)
+    Authors:  Cindy E. Hmelo-Silver, Ravit Golan Duncan, Clark A. Chinn
+    Year:     2007
+    Venue:    Educational Psychologist
+    Category: 03_Learning_Sciences
+    DOI:      10.1080/00461520701263368
+    Link:     https://doi.org/10.1080/00461520701263368
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[69] The ICAP Framework: Linking Cognitive Engagement to Active Learning Outcomes
+    Authors:  Michelene T. H. Chi, Ruth Wylie
+    Year:     2014
+    Venue:    Educational Psychologist
+    Category: 03_Learning_Sciences
+    DOI:      10.1080/00461520.2014.965823
+    Link:     https://doi.org/10.1080/00461520.2014.965823
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[70] The malleability of spatial skills: A meta-analysis of training studies
+    Authors:  David H. Uttal, Nathaniel G. Meadow, Elizabeth Tipton, Linda Liu Hand, Alison R. Alden, Christopher Michael Warren, Nora S. Newcombe
+    Year:     2013
+    Venue:    Psychological Bulletin
+    Category: 03_Learning_Sciences
+    DOI:      10.1037/a0028446
+    Link:     https://doi.org/10.1037/a0028446
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[71] Toward an Instructionally Oriented Theory of Example-Based Learning
+    Authors:  Alexander Renkl
+    Year:     2013
+    Venue:    Cognitive Science
+    Category: 03_Learning_Sciences
+    DOI:      10.1111/cogs.12086
+    Link:     https://doi.org/10.1111/cogs.12086
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[72] Understanding Tutor Learning: Knowledge-Building and Knowledge-Telling in Peer Tutors’ Explanations and Questions
+    Authors:  Rod D. Roscoe, Michelene T. H. Chi
+    Year:     2007
+    Venue:    Review of Educational Research
+    Category: 03_Learning_Sciences
+    DOI:      10.3102/0034654307309920
+    Link:     https://doi.org/10.3102/0034654307309920
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[73] Variables associated with achievement in higher education: A systematic review of meta-analyses
+    Authors:  Michael Schneider, Franzis Preckel
+    Year:     2017
+    Venue:    Psychological Bulletin
+    Category: 03_Learning_Sciences
+    DOI:      10.1037/bul0000098
+    Link:     https://doi.org/10.1037/bul0000098
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[74] Why Peer Discussion Improves Student Performance on In-Class Concept Questions
+    Authors:  Michelle K. Smith, W. B. Wood, Wendy K. Adams, Carl Wieman, Jenny Knight, Nancy Ann Guild, Tin Tin Su
+    Year:     2009
+    Venue:    Science
+    Category: 03_Learning_Sciences
+    DOI:      10.1126/science.1165919
+    Link:     https://doi.org/10.1126/science.1165919
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[75] An effective metacognitive strategy: learning by doing and explaining with a computer-based Cognitive Tutor
+    Authors:  Vincent A. W. M. M. Aleven, Kenneth R. Koedinger
+    Year:     2002
+    Venue:    Cognitive Science
+    Category: 04_AI_in_Education
+    DOI:      10.1016/s0364-0213(02)00061-7
+    Link:     https://doi.org/10.1016/s0364-0213(02)00061-7
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[76] AutoTutor: A tutor with dialogue in natural language
+    Authors:  Arthur C. Graesser, Shulan Lu, G. Tanner Jackson, Heather Hite Mitchell, Mathew Ventura, Andrew McGregor Olney, Max M. Louwerse
+    Year:     2004
+    Venue:    Behavior Research Methods, Instruments, & Computers
+    Category: 04_AI_in_Education
+    DOI:      10.3758/bf03195563
+    Link:     https://doi.org/10.3758/bf03195563
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[77] Confusion can be beneficial for learning
+    Authors:  Sidney K. D’Mello, Blair A. Lehman, Reinhard H. Pekrun, Arthur C. Graesser
+    Year:     2012
+    Venue:    Learning and Instruction
+    Category: 04_AI_in_Education
+    DOI:      10.1016/j.learninstruc.2012.05.003
+    Link:     https://doi.org/10.1016/j.learninstruc.2012.05.003
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[78] Dynamics of affective states during complex learning
+    Authors:  Sidney K. D’Mello, Arthur C. Graesser
+    Year:     2011
+    Venue:    Learning and Instruction
+    Category: 04_AI_in_Education
+    DOI:      10.1016/j.learninstruc.2011.10.001
+    Link:     https://doi.org/10.1016/j.learninstruc.2011.10.001
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[79] Effectiveness of Cognitive Tutor Algebra I at Scale
+    Authors:  John F. Pane, Beth Ann Griffin, Daniel F. McCaffrey, Rita T. Karam
+    Year:     2014
+    Venue:    Educational Evaluation and Policy Analysis
+    Category: 04_AI_in_Education
+    DOI:      10.3102/0162373713507480
+    Link:     https://doi.org/10.3102/0162373713507480
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[80] Effectiveness of Intelligent Tutoring Systems: A Meta-Analytic Review
+    Authors:  James A. Kulik, J. Dexter Fletcher
+    Year:     2016
+    Venue:    Review of Educational Research
+    Category: 04_AI_in_Education
+    DOI:      10.3102/0034654315581420
+    Link:     https://doi.org/10.3102/0034654315581420
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[81] Effects of Generative Artificial Intelligence on K-12 and Higher Education Students’ Learning Outcomes: A Meta-Analysis
+    Authors:  Xiaohong Liu, Baoxin Guo, Wei He, Xiaoyong Hu
+    Year:     2025
+    Venue:    Journal of Educational Computing Research
+    Category: 04_AI_in_Education
+    DOI:      10.1177/07356331251329185
+    Link:     https://doi.org/10.1177/07356331251329185
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[82] Improving students’ help-seeking skills using metacognitive feedback in an intelligent tutoring system
+    Authors:  Ido Roll, Vincent A. W. M. M. Aleven, Bruce M. McLaren, Kenneth R. Koedinger
+    Year:     2010
+    Venue:    Learning and Instruction
+    Category: 04_AI_in_Education
+    DOI:      10.1016/j.learninstruc.2010.07.004
+    Link:     https://doi.org/10.1016/j.learninstruc.2010.07.004
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[83] Intelligent tutoring systems and learning outcomes: A meta-analysis
+    Authors:  Wenting Ma, Olusola Adesope, John C. Nesbit, Qing Liu
+    Year:     2014
+    Venue:    Journal of Educational Psychology
+    Category: 04_AI_in_Education
+    DOI:      10.1037/a0037123
+    Link:     https://doi.org/10.1037/a0037123
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[84] Knowledge tracing: Modeling the acquisition of procedural knowledge
+    Authors:  Albert T. Corbett, John R. Anderson
+    Year:     1995
+    Venue:    User Modeling and User-Adapted Interaction
+    Category: 04_AI_in_Education
+    DOI:      10.1007/bf01099821
+    Link:     https://doi.org/10.1007/bf01099821
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[85] Student Learning Benefits of a Mixed-Reality Teacher Awareness Tool in AI-Enhanced Classrooms
+    Authors:  Kenneth Holstein, Bruce M. McLaren, Vincent A. W. M. M. Aleven
+    Year:     2018
+    Venue:    Lecture Notes in Computer Science
+    Category: 04_AI_in_Education
+    DOI:      10.1007/978-3-319-93843-1_12
+    Link:     https://doi.org/10.1007/978-3-319-93843-1_12
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[86] The 2 Sigma Problem: The Search for Methods of Group Instruction as Effective as One-to-One Tutoring
+    Authors:  Benjamin Samuel Bloom
+    Year:     1984
+    Venue:    Educational Researcher
+    Category: 04_AI_in_Education
+    DOI:      10.3102/0013189x013006004
+    Link:     https://doi.org/10.3102/0013189x013006004
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[87] The Effectiveness of AI on K-12 Students’ Mathematics Learning: A Systematic Review and Meta-Analysis
+    Authors:  Linxuan Yi, Di Liu, Tiancheng Jiang, Yucheng Xian
+    Year:     2024
+    Venue:    International Journal of Science and Mathematics Education
+    Category: 04_AI_in_Education
+    DOI:      10.1007/s10763-024-10499-7
+    Link:     https://doi.org/10.1007/s10763-024-10499-7
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[88] The Efficacy of Artificial Intelligence-Enabled Adaptive Learning Systems From 2010 to 2022 on Learner Outcomes: A Meta-Analysis
+    Authors:  Xiaoman Wang, Rui Huang, Max Sommer, Bo Pei, Poorya Shidfar, Muhammad Shahroze Rehman, Albert Dieter Ritzhaupt, Florence Martin
+    Year:     2024
+    Venue:    Journal of Educational Computing Research
+    Category: 04_AI_in_Education
+    DOI:      10.1177/07356331241240459
+    Link:     https://doi.org/10.1177/07356331241240459
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[89] The Relative Effectiveness of Human Tutoring, Intelligent Tutoring Systems, and Other Tutoring Systems
+    Authors:  Kurt A. VanLehn
+    Year:     2011
+    Venue:    Educational Psychologist
+    Category: 04_AI_in_Education
+    DOI:      10.1080/00461520.2011.611369
+    Link:     https://doi.org/10.1080/00461520.2011.611369
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[90] Abstract or Concrete Examples in Learning Mathematics? A Replication and Elaboration of Kaminski, Sloutsky, and Heckler's Study
+    Authors:  Dirk De Bock, Johan Deprez, Wim VAN DOOREN, Michel Roelens, Lieven Verschaffel
+    Year:     2011
+    Venue:    Journal for Research in Mathematics Education
+    Category: 05_Transfer_of_Learning
+    DOI:      10.5951/jresematheduc.42.2.0109
+    Link:     https://doi.org/10.5951/jresematheduc.42.2.0109
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[91] Analogical transfer, problem similarity, and expertise
+    Authors:  Laura R. Novick
+    Year:     1988
+    Venue:    Journal of Experimental Psychology: Learning, Memory, and Cognition
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1037/0278-7393.14.3.510
+    Link:     https://doi.org/10.1037/0278-7393.14.3.510
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[92] Analogy, higher order thinking, and education
+    Authors:  Lindsey Engle Richland, Nina K. Simms
+    Year:     2015
+    Venue:    Wiley Interdisciplinary Reviews Cognitive Science
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1002/wcs.1336
+    Link:     https://doi.org/10.1002/wcs.1336
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[93] Chapter 3: Rethinking Transfer: A Simple Proposal With Multiple Implications
+    Authors:  John D. Bransford, Daniel L. Schwartz
+    Year:     1999
+    Venue:    Review of Research in Education
+    Category: 05_Transfer_of_Learning
+    DOI:      10.2307/1167267
+    Link:     https://doi.org/10.2307/1167267
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[94] Cognitive Supports for Analogies in the Mathematics Classroom
+    Authors:  Lindsey Engle Richland, Osnat Zur, Keith James Holyoak
+    Year:     2007
+    Venue:    Science
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1126/science.1142103
+    Link:     https://doi.org/10.1126/science.1142103
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[95] Concreteness Fading in Mathematics and Science Instruction: a Systematic Review
+    Authors:  Emily R. Fyfe, Nicole M. McNeil, Ji Yun Son, Robert L. Goldstone
+    Year:     2014
+    Venue:    Educational Psychology Review
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1007/s10648-014-9249-3
+    Link:     https://doi.org/10.1007/s10648-014-9249-3
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[96] Effects of Variation and Prior Knowledge on Abstract Concept Learning
+    Authors:  David W. Braithwaite, Robert L. Goldstone
+    Year:     2015
+    Venue:    Cognition and Instruction
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1080/07370008.2015.1067215
+    Link:     https://doi.org/10.1080/07370008.2015.1067215
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[97] Generative learning versus retrieval practice in learning from text: The cohesion and elaboration of the text matters
+    Authors:  Julian Roelle, Matthias Nückles
+    Year:     2019
+    Venue:    Journal of Educational Psychology
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1037/edu0000345
+    Link:     https://doi.org/10.1037/edu0000345
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[98] Interdomain transfer between isomorphic topics in algebra and physics
+    Authors:  Miriam Bassok, Keith James Holyoak
+    Year:     1989
+    Venue:    Journal of Experimental Psychology: Learning, Memory, and Cognition
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1037/0278-7393.15.1.153
+    Link:     https://doi.org/10.1037/0278-7393.15.1.153
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[99] Interleaved practice in multi-dimensional learning tasks: Which dimension should we interleave?
+    Authors:  Martina Angela Rau, Vincent A. W. M. M. Aleven, Nikol Rummel
+    Year:     2012
+    Venue:    Learning and Instruction
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1016/j.learninstruc.2012.07.003
+    Link:     https://doi.org/10.1016/j.learninstruc.2012.07.003
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[100] Knowledge to Go: A Motivational and Dispositional View of Transfer
+    Authors:  David N. Perkins, Gavriel Salomon
+    Year:     2012
+    Venue:    Educational Psychologist
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1080/00461520.2012.693354
+    Link:     https://doi.org/10.1080/00461520.2012.693354
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[101] Learning Through Case Comparisons: A Meta-Analytic Review
+    Authors:  Louis Alfieri, Timothy J. Nokes-Malach, Christian Dieter Schunn
+    Year:     2013
+    Venue:    Educational Psychologist
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1080/00461520.2013.775712
+    Link:     https://doi.org/10.1080/00461520.2013.775712
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[102] Overcoming contextual limitations on problem-solving transfer
+    Authors:  Richard Catrambone, Keith James Holyoak
+    Year:     1989
+    Venue:    Journal of Experimental Psychology: Learning, Memory, and Cognition
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1037/0278-7393.15.6.1147
+    Link:     https://doi.org/10.1037/0278-7393.15.6.1147
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[103] Quizzing in Middle-School Science: Successful Transfer Performance on Classroom Exams
+    Authors:  Mark A. McDaniel, Ruthann C. Thomas, Pooja K. Agarwal, Kathleen B. McDermott, Henry Lederer Roediger III
+    Year:     2013
+    Venue:    Applied Cognitive Psychology
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1002/acp.2914
+    Link:     https://doi.org/10.1002/acp.2914
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[104] Relational categories as a bridge between cognitive and educational research
+    Authors:  Micah B. Goldwater, Lennart Schalk
+    Year:     2016
+    Venue:    Psychological Bulletin
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1037/bul0000043
+    Link:     https://doi.org/10.1037/bul0000043
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[105] Retrieval Practice Benefits Deductive Inference
+    Authors:  Luke G. Eglington, Sean H. K. Kang
+    Year:     2016
+    Venue:    Educational Psychology Review
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1007/s10648-016-9386-y
+    Link:     https://doi.org/10.1007/s10648-016-9386-y
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[106] Rocky Roads to Transfer: Rethinking Mechanism of a Neglected Phenomenon
+    Authors:  Gavriel Salomon, David N. Perkins
+    Year:     1989
+    Venue:    Educational Psychologist
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1207/s15326985ep2402_1
+    Link:     https://doi.org/10.1207/s15326985ep2402_1
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[107] Seeing Deep Structure From the Interactions of Surface Features
+    Authors:  Michelene T. H. Chi, Kurt A. VanLehn
+    Year:     2012
+    Venue:    Educational Psychologist
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1080/00461520.2012.695709
+    Link:     https://doi.org/10.1080/00461520.2012.695709
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[108] Specific and Varied Practice of Motor Skill
+    Authors:  Robert Kerr, Bernard F. Booth
+    Year:     1978
+    Venue:    Perceptual and Motor Skills
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1177/003151257804600201
+    Link:     https://doi.org/10.1177/003151257804600201
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[109] Testing encourages transfer between factual and application questions in an online learning environment
+    Authors:  Ruthann C. Thomas, Christina R. Weywadt, Janis L. Anderson, Brenda Martinez-Papponi, Mark A. McDaniel
+    Year:     2018
+    Venue:    Journal of Applied Research in Memory and Cognition
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1016/j.jarmac.2018.03.007
+    Link:     https://doi.org/10.1016/j.jarmac.2018.03.007
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[110] Testing Enhances the Transfer of Learning
+    Authors:  Shana K. Carpenter
+    Year:     2012
+    Venue:    Current Directions in Psychological Science
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1177/0963721412452728
+    Link:     https://doi.org/10.1177/0963721412452728
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[111] Tests enhance the transfer of learning
+    Authors:  Doug Rohrer, Kelli Taylor, Brandon Sholar
+    Year:     2010
+    Venue:    Journal of Experimental Psychology: Learning, Memory, and Cognition
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1037/a0017678
+    Link:     https://doi.org/10.1037/a0017678
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[112] The Actor-Oriented Transfer Perspective and Its Contributions to Educational Research and Practice
+    Authors:  Joanne Lobato
+    Year:     2012
+    Venue:    Educational Psychologist
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1080/00461520.2012.693353
+    Link:     https://doi.org/10.1080/00461520.2012.693353
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[113] The Advantage of Abstract Examples in Learning Math
+    Authors:  Jennifer A. Kaminski, Vladimir M. Sloutsky, Andrew F. Heckler
+    Year:     2008
+    Venue:    Science
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1126/science.1154659
+    Link:     https://doi.org/10.1126/science.1154659
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[114] The Import of Knowledge Export: Connecting Findings and Theories of Transfer of Learning
+    Authors:  Samuel B. Day, Robert L. Goldstone
+    Year:     2012
+    Venue:    Educational Psychologist
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1080/00461520.2012.696438
+    Link:     https://doi.org/10.1080/00461520.2012.696438
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[115] The nature and transfer of cognitive skills
+    Authors:  Niels Taatgen
+    Year:     2013
+    Venue:    Psychological Review
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1037/a0033138
+    Link:     https://doi.org/10.1037/a0033138
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[116] The testing effect and analogical problem-solving
+    Authors:  Daniel J. Peterson, Kathryn T. Wissman
+    Year:     2018
+    Venue:    Memory
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1080/09658211.2018.1491603
+    Link:     https://doi.org/10.1080/09658211.2018.1491603
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[117] The testing effect with authentic educational materials: A cautionary note
+    Authors:  Cynthia L. Wooldridge, Julie M. Bugg, Mark A. McDaniel, Yiyi Liu
+    Year:     2014
+    Venue:    Journal of Applied Research in Memory and Cognition
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1037/h0101801
+    Link:     https://doi.org/10.1037/h0101801
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[118] The Transfer of Scientific Principles Using Concrete and Idealized Simulations
+    Authors:  Robert L. Goldstone, Ji Yun Son
+    Year:     2004
+    Venue:    Journal of the Learning Sciences
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1207/s15327809jls1401_4
+    Link:     https://doi.org/10.1207/s15327809jls1401_4
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[119] The Variability Effect: When Instructional Variability Is Advantageous
+    Authors:  Vicki Likourezos, Slava Kalyuga, John Sweller
+    Year:     2019
+    Venue:    Educational Psychology Review
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1007/s10648-019-09462-8
+    Link:     https://doi.org/10.1007/s10648-019-09462-8
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[120] When and where do we apply what we learn?: A taxonomy for far transfer
+    Authors:  Susan M. Barnett, Stephen J. Ceci
+    Year:     2002
+    Venue:    Psychological Bulletin
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1037/0033-2909.128.4.612
+    Link:     https://doi.org/10.1037/0033-2909.128.4.612
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[121] A systematic review of approaches for teaching introductory programming and their influence on success
+    Authors:  Arto Vihavainen, Jonne Airaksinen, Christopher Watson
+    Year:     2014
+    Venue:    ACM Conference on International Computing Education Research (ICER)
+    Category: 06_Educational_Methods
+    DOI:      10.1145/2632320.2632349
+    Link:     https://doi.org/10.1145/2632320.2632349
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[122] A Systematic Review of Research on Personalized Learning: Personalized by Whom, to What, How, and for What Purpose(s)?
+    Authors:  Matthew L. Bernacki, Meghan J. Greene, Nikki G. Lobczowski
+    Year:     2021
+    Venue:    Educational Psychology Review
+    Category: 06_Educational_Methods
+    DOI:      10.1007/s10648-021-09615-8
+    Link:     https://doi.org/10.1007/s10648-021-09615-8
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[123] Academic Interventions for Elementary and Middle School Students With Low Socioeconomic Status: A Systematic Review and Meta-Analysis
+    Authors:  Jens Dietrichson, Martin Bøg, Trine Filges, Anne-Marie Klint Jørgensen
+    Year:     2017
+    Venue:    Review of Educational Research
+    Category: 06_Educational_Methods
+    DOI:      10.3102/0034654316687036
+    Link:     https://doi.org/10.3102/0034654316687036
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[124] Assessment and Classroom Learning
+    Authors:  Paul Black, Dylan Wiliam
+    Year:     1998
+    Venue:    Assessment in Education Principles Policy and Practice
+    Category: 06_Educational_Methods
+    DOI:      10.1080/0969595980050102
+    Link:     https://doi.org/10.1080/0969595980050102
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[125] Blueprints for complex learning: The 4C/ID-model
+    Authors:  Jeroen J. G. van Merriënboer, Richard E. Clark, Marcel B. M. De Croock
+    Year:     2002
+    Venue:    Educational Technology Research and Development
+    Category: 06_Educational_Methods
+    DOI:      10.1007/bf02504993
+    Link:     https://doi.org/10.1007/bf02504993
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[126] Does comparing solution methods facilitate conceptual and procedural knowledge? An experimental study on learning to solve equations
+    Authors:  Bethany Rittle-Johnson, Jon R. Star
+    Year:     2007
+    Venue:    Journal of Educational Psychology
+    Category: 06_Educational_Methods
+    DOI:      10.1037/0022-0663.99.3.561
+    Link:     https://doi.org/10.1037/0022-0663.99.3.561
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[127] Effectiveness of Mastery Learning Programs: A Meta-Analysis
+    Authors:  Chen-Lin C. Kulik, James A. Kulik, Robert L. Bangert-Drowns
+    Year:     1990
+    Venue:    Review of Educational Research
+    Category: 06_Educational_Methods
+    DOI:      10.3102/00346543060002265
+    Link:     https://doi.org/10.3102/00346543060002265
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[128] Empirical Benchmarks for Interpreting Effect Sizes in Research
+    Authors:  Carolyn J. Hill, Howard S. Bloom, Alison Rebeck Black, Mark W. Lipsey
+    Year:     2008
+    Venue:    Child Development Perspectives
+    Category: 06_Educational_Methods
+    DOI:      10.1111/j.1750-8606.2008.00061.x
+    Link:     https://doi.org/10.1111/j.1750-8606.2008.00061.x
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[129] Facts Are More Important Than Novelty: Replication in the Education Sciences
+    Authors:  Matthew C. Makel, Jonathan A. Plucker
+    Year:     2014
+    Venue:    Educational Researcher
+    Category: 06_Educational_Methods
+    DOI:      10.3102/0013189x14545513
+    Link:     https://doi.org/10.3102/0013189x14545513
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[130] Physical and Virtual Laboratories in Science and Engineering Education
+    Authors:  Ton de Jong, Marcia C. Linn, Zacharias C. Zacharia
+    Year:     2013
+    Venue:    Science
+    Category: 06_Educational_Methods
+    DOI:      10.1126/science.1230579
+    Link:     https://doi.org/10.1126/science.1230579
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[131] Strategies for Teaching Students to Think Critically: A Meta-Analysis
+    Authors:  Philip C. Abrami, Robert M. Bernard, Eugene Borokhovski, David Isaac Waddington, C. Anne Wade, Tonje J. Persson
+    Year:     2015
+    Venue:    Review of Educational Research
+    Category: 06_Educational_Methods
+    DOI:      10.3102/0034654314551063
+    Link:     https://doi.org/10.3102/0034654314551063
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[132] Teaching critical thinking for transfer across domains: Disposition, skills, structure training, and metacognitive monitoring
+    Authors:  Diane F. Halpern
+    Year:     1998
+    Venue:    American Psychologist
+    Category: 06_Educational_Methods
+    DOI:      10.1037/0003-066x.53.4.449
+    Link:     https://doi.org/10.1037/0003-066x.53.4.449
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+
+[133] The flipped classroom: A meta-analysis of effects on student performance across disciplines and education levels
+    Authors:  Peter Strelan, Amanda J. Osborn, Edward Palmer
+    Year:     2020
+    Venue:    Educational Research Review
+    Category: 06_Educational_Methods
+    DOI:      10.1016/j.edurev.2020.100314
+    Link:     https://doi.org/10.1016/j.edurev.2020.100314
+    Reason:   Paywall or restricted access: no open-access copy is listed in the sources checked.
+

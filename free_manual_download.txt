@@ -1,0 +1,1489 @@
+FREE TO READ, NOT YET DOWNLOADED (135)
+These are recorded as open access, so they are kept out of pending.txt. The hosts blocked or failed automated
+downloads. Open the free link in a normal browser and save the PDF into the category folder shown.
+
+[1] A systematic and meta-analytic review of the impact of sleep restriction on memory formation
+    Authors:  Rebecca Crowley, Eleanor Alderman, Amir-Homayoun Javadi, Jakke Tamminen
+    Year:     2024
+    Venue:    Neuroscience & Biobehavioral Reviews
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1016/j.neubiorev.2024.105929
+    Link:     https://doi.org/10.1016/j.neubiorev.2024.105929
+    Free at:  https://kar.kent.ac.uk/107573/13/A.H.%20Javadi%20-%20A%20systematic%20and%20meta-analytic%20review%20of%20the%20impact%20of%20sleep%20-%20PPDF.pdf
+    Save as:  A-systematic-and-meta-analytic-review-of-the-impact-of-sleep-restriction-on-memory-formation-Crowley.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[2] About Sleep's Role in Memory
+    Authors:  Björn Rasch, Jan Born
+    Year:     2013
+    Venue:    Physiological Reviews
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1152/physrev.00032.2012
+    Link:     https://doi.org/10.1152/physrev.00032.2012
+    Free at:  https://pmc.ncbi.nlm.nih.gov/articles/PMC3768102/
+    Save as:  About-Sleeps-Role-in-Memory-Rasch.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[3] Brain Mechanisms of Concept Learning
+    Authors:  Dagmar Zeithamová, Michael L. Mack, Kurt Braunlich, Tyler H. Davis, Carol Augart Seger, Marlieke T. R. van Kesteren, Andreas Wutz
+    Year:     2019
+    Venue:    Journal of Neuroscience
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1523/jneurosci.1166-19.2019
+    Link:     https://doi.org/10.1523/jneurosci.1166-19.2019
+    Free at:  https://pmc.ncbi.nlm.nih.gov/articles/PMC6794919/
+    Save as:  Brain-Mechanisms-of-Concept-Learning-Zeithamova.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[4] Consolidation Promotes the Emergence of Representational Overlap in the Hippocampus and Medial Prefrontal Cortex
+    Authors:  Alexa Tompary, Lila Davachi
+    Year:     2017
+    Venue:    Neuron
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1016/j.neuron.2017.09.005
+    Link:     https://doi.org/10.1016/j.neuron.2017.09.005
+    Free at:  https://europepmc.org/articles/PMC5630271
+    Save as:  Consolidation-Promotes-the-Emergence-of-Representational-Overlap-in-the-Hippocampus-and-Medial-Prefrontal-Cortex-Tompary.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[5] Executive Functions
+    Authors:  Adele D. Diamond
+    Year:     2012
+    Venue:    Annual Review of Psychology
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1146/annurev-psych-113011-143750
+    Link:     https://doi.org/10.1146/annurev-psych-113011-143750
+    Free at:  https://pmc.ncbi.nlm.nih.gov/articles/PMC4084861/
+    Save as:  Executive-Functions-Diamond.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[6] How schema and novelty augment memory formation
+    Authors:  Marlieke T. R. van Kesteren, Dirk J. Ruiter, Guillén Fernández, Richard N. Henson
+    Year:     2012
+    Venue:    Trends in Neurosciences
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1016/j.tins.2012.02.001
+    Link:     https://doi.org/10.1016/j.tins.2012.02.001
+    Free at:  https://repository.ubn.ru.nl//bitstream/handle/2066/108156/108156.pdf
+    Save as:  How-schema-and-novelty-augment-memory-formation-van-Kesteren.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[7] Memory Consolidation
+    Authors:  Larry R. Squire, Lisa Genzel, John T. Wixted, Richard G. M. Morris
+    Year:     2015
+    Venue:    Cold Spring Harbor Perspectives in Biology
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1101/cshperspect.a021766
+    Link:     https://doi.org/10.1101/cshperspect.a021766
+    Free at:  https://pmc.ncbi.nlm.nih.gov/articles/PMC4526749/
+    Save as:  Memory-Consolidation-Squire.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[8] Memory engrams: Recalling the past and imagining the future
+    Authors:  Sheena A. Josselyn, Susumu Tonegawa
+    Year:     2020
+    Venue:    Science
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1126/science.aaw4325
+    Link:     https://doi.org/10.1126/science.aaw4325
+    Free at:  https://pmc.ncbi.nlm.nih.gov/articles/PMC7577560/
+    Save as:  Memory-engrams-Recalling-the-past-and-imagining-the-future-Josselyn.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[9] Neural predictors of individual differences in response to math tutoring in primary-grade school children
+    Authors:  Kaustubh Supekar, Anna G. Swigart, Caitlin Tenison, Dietsje Jolles, Miriam Rosenberg-Lee, Lynn S. Fuchs, Vinod Menon
+    Year:     2013
+    Venue:    Proceedings of the National Academy of Sciences
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1073/pnas.1222154110
+    Link:     https://doi.org/10.1073/pnas.1222154110
+    Free at:  https://pmc.ncbi.nlm.nih.gov/articles/PMC3657798/
+    Save as:  Neural-predictors-of-individual-differences-in-response-to-math-tutoring-in-primary-grade-school-children-Supekar.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[10] Neural Representations of Physics Concepts
+    Authors:  Robert A. Mason, Marcel Adam Just
+    Year:     2016
+    Venue:    Psychological Science
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1177/0956797616641941
+    Link:     https://doi.org/10.1177/0956797616641941
+    Free at:  https://doi.org/10.1184/r1/6617288
+    Save as:  Neural-Representations-of-Physics-Concepts-Mason.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[11] Neurocognitive mechanisms of the “testing effect”: A review
+    Authors:  Gesa S. E. van den Broek, Atsuko Takashima, Carola Wiklund-Hörnqvist, Linnea Karlsson Wirebring, Eliane Segers, Ludo T. W. Verhoeven, Lars H Nyberg
+    Year:     2016
+    Venue:    Trends in Neuroscience and Education
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1016/j.tine.2016.05.001
+    Link:     https://doi.org/10.1016/j.tine.2016.05.001
+    Free at:  https://hdl.handle.net/11858/00-001M-0000-002B-87A9-1
+    Save as:  Neurocognitive-mechanisms-of-the-testing-effect-A-review-van-den-Broek.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[12] Plasticity in gray and white: neuroimaging changes in brain structure during learning
+    Authors:  Robert J. Zatorre, R. Douglas Fields, Heidi Johansen-Berg
+    Year:     2012
+    Venue:    Nature Neuroscience
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1038/nn.3045
+    Link:     https://doi.org/10.1038/nn.3045
+    Free at:  https://pmc.ncbi.nlm.nih.gov/articles/PMC3660656/
+    Save as:  Plasticity-in-gray-and-white-neuroimaging-changes-in-brain-structure-during-learning-Zatorre.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[13] Promoting memory consolidation during sleep: A meta-analysis of targeted memory reactivation
+    Authors:  Xiaoqing Hu, Larry Y. Cheng, Man Hey Chiu, Ken A. Paller
+    Year:     2020
+    Venue:    Psychological Bulletin
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1037/bul0000223
+    Link:     https://doi.org/10.1037/bul0000223
+    Free at:  https://pmc.ncbi.nlm.nih.gov/articles/PMC7144680/
+    Save as:  Promoting-memory-consolidation-during-sleep-A-meta-analysis-of-targeted-memory-reactivation-Hu.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[14] Reading intervention and neuroplasticity: A systematic review and meta-analysis of brain changes associated with reading intervention
+    Authors:  Meaghan V. Perdue, Kelly Mahaffy, Katherine Vlahcevic, Emma Wolfman, Florina Erbeli, Fabio Richlan, Nicole Landi
+    Year:     2021
+    Venue:    Neuroscience & Biobehavioral Reviews
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1016/j.neubiorev.2021.11.011
+    Link:     https://doi.org/10.1016/j.neubiorev.2021.11.011
+    Free at:  https://www.ncbi.nlm.nih.gov/pmc/articles/10327490
+    Save as:  Reading-intervention-and-neuroplasticity-A-systematic-review-and-meta-analysis-of-brain-changes-associated-with-reading-intervention-Perdue.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[15] States of Curiosity Modulate Hippocampus-Dependent Learning via the Dopaminergic Circuit
+    Authors:  Matthias J. Gruber, Bernard D. Gelman, Charan Ranganath
+    Year:     2014
+    Venue:    Neuron
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1016/j.neuron.2014.08.060
+    Link:     https://doi.org/10.1016/j.neuron.2014.08.060
+    Free at:  https://pmc.ncbi.nlm.nih.gov/articles/PMC4252494/
+    Save as:  States-of-Curiosity-Modulate-Hippocampus-Dependent-Learning-via-the-Dopaminergic-Circuit-Gruber.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[16] Strengthening Individual Memories by Reactivating Them During Sleep
+    Authors:  John D. Rudoy, Joel L. Voss, Carmen E. Westerberg, Ken A. Paller
+    Year:     2009
+    Venue:    Science
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1126/science.1179013
+    Link:     https://doi.org/10.1126/science.1179013
+    Free at:  https://pmc.ncbi.nlm.nih.gov/articles/PMC2990343/
+    Save as:  Strengthening-Individual-Memories-by-Reactivating-Them-During-Sleep-Rudoy.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[17] The Attention System of the Human Brain: 20 Years After
+    Authors:  Steven E. Petersen, Michael I. Posner
+    Year:     2012
+    Venue:    Annual Review of Neuroscience
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1146/annurev-neuro-062111-150525
+    Link:     https://doi.org/10.1146/annurev-neuro-062111-150525
+    Free at:  https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/
+    Save as:  The-Attention-System-of-the-Human-Brain-20-Years-After-Petersen.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[18] The Consolidation and Transformation of Memory
+    Authors:  Yadin Dudai, Avi Karni, Jan Born
+    Year:     2015
+    Venue:    Neuron
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1016/j.neuron.2015.09.004
+    Link:     https://doi.org/10.1016/j.neuron.2015.09.004
+    Free at:  https://www.cell.com/article/S0896627315007618/pdf
+    Save as:  The-Consolidation-and-Transformation-of-Memory-Dudai.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[19] The neuroscience of active learning and direct instruction
+    Authors:  Janet M. Dubinsky, Arif A. Hamid
+    Year:     2024
+    Venue:    Neuroscience & Biobehavioral Reviews
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1016/j.neubiorev.2024.105737
+    Link:     https://doi.org/10.1016/j.neubiorev.2024.105737
+    Free at:  https://www.sciencedirect.com/science/article/pii/S0149763424002069/pdf
+    Save as:  The-neuroscience-of-active-learning-and-direct-instruction-Dubinsky.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[20] The practical and principled problems with educational neuroscience
+    Authors:  Jeffrey S. Bowers
+    Year:     2016
+    Venue:    Psychological Review
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1037/rev0000025
+    Link:     https://doi.org/10.1037/rev0000025
+    Free at:  https://research-information.bris.ac.uk/files/58560169/bowers.educational_neuroscience.in_press.pdf
+    Save as:  The-practical-and-principled-problems-with-educational-neuroscience-Bowers.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[21] The Psychology and Neuroscience of Curiosity
+    Authors:  Celeste Kidd, Benjamin Yost Hayden
+    Year:     2015
+    Venue:    Neuron
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1016/j.neuron.2015.09.010
+    Link:     https://doi.org/10.1016/j.neuron.2015.09.010
+    Free at:  https://pmc.ncbi.nlm.nih.gov/articles/PMC4635443/
+    Save as:  The-Psychology-and-Neuroscience-of-Curiosity-Kidd.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[22] The Temporal Dynamics of Brain-to-Brain Synchrony Between Students and Teachers Predict Learning Outcomes
+    Authors:  Ido Davidesco, Emma Laurent, Henry Valk, Tessa V. West, Catherine Milne, David Poeppel, Suzanne Dikker
+    Year:     2023
+    Venue:    Psychological Science
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1177/09567976231163872
+    Link:     https://doi.org/10.1177/09567976231163872
+    Free at:  https://www.biorxiv.org/content/biorxiv/early/2019/09/27/644047.full.pdf
+    Save as:  The-Temporal-Dynamics-of-Brain-to-Brain-Synchrony-Between-Students-and-Teachers-Predict-Learning-Outcomes-Davidesco.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[23] The Wick in the Candle of Learning: Epistemic Curiosity Activates Reward Circuitry and Enhances Memory
+    Authors:  Min Jeong Kang, Ming Hsu, Ian M. Krajbich, George F. Loewenstein, Samuel M. McClure, Joseph Tao-yi Wang, Colin F. Camerer
+    Year:     2009
+    Venue:    Psychological Science
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1111/j.1467-9280.2009.02402.x
+    Link:     https://doi.org/10.1111/j.1467-9280.2009.02402.x
+    Free at:  https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=1308286
+    Save as:  The-Wick-in-the-Candle-of-Learning-Epistemic-Curiosity-Activates-Reward-Circuitry-and-Enhances-Memory-Kang.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[24] What Is a Cognitive Map? Organizing Knowledge for Flexible Behavior
+    Authors:  Timothy E.J. Behrens, Timothy Müller, James C. R. Whittington, Shirley Mark, Alon Boaz Baram, Kimberly L. Stachenfeld, Zeb L. Kurth-Nelson
+    Year:     2018
+    Venue:    Neuron
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1016/j.neuron.2018.10.002
+    Link:     https://doi.org/10.1016/j.neuron.2018.10.002
+    Free at:  https://www.biorxiv.org/content/biorxiv/early/2018/07/10/365593.full.pdf
+    Save as:  What-Is-a-Cognitive-Map-Organizing-Knowledge-for-Flexible-Behavior-Behrens.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[25] Where Is Educational Neuroscience?
+    Authors:  John T. Bruer
+    Year:     2016
+    Venue:    Educational Neuroscience
+    Category: 01_Educational_Neuroscience
+    DOI:      10.1177/2377616115618036
+    Link:     https://doi.org/10.1177/2377616115618036
+    Free at:  https://journals.sagepub.com/doi/pdf/10.1177/2377616115618036
+    Save as:  Where-Is-Educational-Neuroscience-Bruer.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[26] A Meta-Analysis of the Effectiveness and Boundary Conditions of Retrieval Practice, Distributed Practice, and Interleaved Practice in Authentic School Classrooms
+    Authors:  Sterre K. Ruitenburg, Mieke Goos, Guus Lambert, Paul A. Kirschner, Halszka Jarodzka, Gino Camp
+    Year:     2026
+    Venue:    Educational Psychology Review
+    Category: 02_Cognitive_Science
+    DOI:      10.1007/s10648-026-10225-5
+    Link:     https://doi.org/10.1007/s10648-026-10225-5
+    Free at:  https://link.springer.com/content/pdf/10.1007/s10648-026-10225-5.pdf
+    Save as:  A-Meta-Analysis-of-the-Effectiveness-and-Boundary-Conditions-of-Retrieval-Practice-Distributed-Practice-and-Interleaved-Practice-in-Authentic-School-Classrooms-Ruitenburg.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[27] A meta-analysis of the relationship between metacognition and academic achievement in mathematics: From preschool to university
+    Authors:  Yuntian Xie, Feiyan Zeng, Yujing Yang
+    Year:     2024
+    Venue:    Acta Psychologica
+    Category: 02_Cognitive_Science
+    DOI:      10.1016/j.actpsy.2024.104486
+    Link:     https://doi.org/10.1016/j.actpsy.2024.104486
+    Free at:  https://www.sciencedirect.com/science/article/pii/S0001691824003639/pdf
+    Save as:  A-meta-analysis-of-the-relationship-between-metacognition-and-academic-achievement-in-mathematics-From-preschool-to-university-Xie.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[28] A Scale-Invariant Learning Model for Distributed Practice Effects
+    Authors:  Martin Riopel, Patrice Potvin
+    Year:     2026
+    Venue:    Cognitive Science
+    Category: 02_Cognitive_Science
+    DOI:      10.1111/cogs.70200
+    Link:     https://doi.org/10.1111/cogs.70200
+    Free at:  https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cogs.70200
+    Save as:  A-Scale-Invariant-Learning-Model-for-Distributed-Practice-Effects-Riopel.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[29] A systematic review of interleaving as a concept learning strategy
+    Authors:  Jonathan Firth, Ian Rivers, James M. E. Boyle
+    Year:     2021
+    Venue:    Review of Education
+    Category: 02_Cognitive_Science
+    DOI:      10.1002/rev3.3266
+    Link:     https://doi.org/10.1002/rev3.3266
+    Free at:  https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/rev3.3266
+    Save as:  A-systematic-review-of-interleaving-as-a-concept-learning-strategy-Firth.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[30] Adaptive retrieval practice with multiple-choice questions in the university classroom
+    Authors:  Sven Greving, Wolfgang Lenhard, Tobias Richter
+    Year:     2020
+    Venue:    Journal of Computer Assisted Learning
+    Category: 02_Cognitive_Science
+    DOI:      10.1111/jcal.12445
+    Link:     https://doi.org/10.1111/jcal.12445
+    Free at:  https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jcal.12445
+    Save as:  Adaptive-retrieval-practice-with-multiple-choice-questions-in-the-university-classroom-Greving.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[31] Are metacognition interventions in young children effective? Evidence from a series of meta-analyses
+    Authors:  Janina Eberhart, Franziska Ingendahl, Donna Bryce
+    Year:     2024
+    Venue:    Metacognition and Learning
+    Category: 02_Cognitive_Science
+    DOI:      10.1007/s11409-024-09405-x
+    Link:     https://doi.org/10.1007/s11409-024-09405-x
+    Free at:  https://link.springer.com/content/pdf/10.1007/s11409-024-09405-x.pdf
+    Save as:  Are-metacognition-interventions-in-young-children-effective-Evidence-from-a-series-of-meta-analyses-Eberhart.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[32] Cognitive Offloading
+    Authors:  Evan F. Risko, Sam J. Gilbert
+    Year:     2016
+    Venue:    Trends in Cognitive Sciences
+    Category: 02_Cognitive_Science
+    DOI:      10.1016/j.tics.2016.07.002
+    Link:     https://doi.org/10.1016/j.tics.2016.07.002
+    Free at:  https://discovery.ucl.ac.uk/id/eprint/1508770/
+    Save as:  Cognitive-Offloading-Risko.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[33] Cognitive-Load Theory: Methods to Manage Working Memory Load in the Learning of Complex Tasks
+    Authors:  Fred G. W. C. Paas, Jeroen J. G. van Merriënboer
+    Year:     2020
+    Venue:    Current Directions in Psychological Science
+    Category: 02_Cognitive_Science
+    DOI:      10.1177/0963721420922183
+    Link:     https://doi.org/10.1177/0963721420922183
+    Free at:  https://journals.sagepub.com/doi/pdf/10.1177/0963721420922183
+    Save as:  Cognitive-Load-Theory-Methods-to-Manage-Working-Memory-Load-in-the-Learning-of-Complex-Tasks-Paas.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[34] Developing conceptual understanding and procedural skill in mathematics: An iterative process
+    Authors:  Bethany Rittle-Johnson, Robert S. Siegler, Martha Wagner Alibali
+    Year:     2001
+    Venue:    Journal of Educational Psychology
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/0022-0663.93.2.346
+    Link:     https://doi.org/10.1037/0022-0663.93.2.346
+    Free at:  https://doi.org/10.1184/r1/6614285
+    Save as:  Developing-conceptual-understanding-and-procedural-skill-in-mathematics-An-iterative-process-Rittle-Johnson.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[35] Distributed practice in verbal recall tasks: A review and quantitative synthesis
+    Authors:  Nicholas J. Cepeda, Harold Pashler, Edward Vul, John T. Wixted, Doug Rohrer
+    Year:     2006
+    Venue:    Psychological Bulletin
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/0033-2909.132.3.354
+    Link:     https://doi.org/10.1037/0033-2909.132.3.354
+    Free at:  https://escholarship.org/content/qt3rr6q10c/qt3rr6q10c.pdf?t=lnr1h0
+    Save as:  Distributed-practice-in-verbal-recall-tasks-A-review-and-quantitative-synthesis-Cepeda.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[36] Evaluating the Theoretic Adequacy and Applied Potential of Computational Models of the Spacing Effect
+    Authors:  Matthew M. Walsh, Kevin A. Gluck, Glenn Gunzelmann, Tiffany S. Jastrzembski, Michael A. Krusmark
+    Year:     2018
+    Venue:    Cognitive Science
+    Category: 02_Cognitive_Science
+    DOI:      10.1111/cogs.12602
+    Link:     https://doi.org/10.1111/cogs.12602
+    Free at:  https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cogs.12602
+    Save as:  Evaluating-the-Theoretic-Adequacy-and-Applied-Potential-of-Computational-Models-of-the-Spacing-Effect-Walsh.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[37] Generalizing test-enhanced learning from the laboratory to the classroom
+    Authors:  Mark A. McDaniel, Henry Lederer Roediger III, Kathleen B. McDermott
+    Year:     2007
+    Venue:    Psychonomic Bulletin & Review
+    Category: 02_Cognitive_Science
+    DOI:      10.3758/bf03194052
+    Link:     https://doi.org/10.3758/bf03194052
+    Free at:  https://link.springer.com/content/pdf/10.3758/BF03194052.pdf
+    Save as:  Generalizing-test-enhanced-learning-from-the-laboratory-to-the-classroom-McDaniel.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[38] Guessing as a learning intervention: A meta-analytic review of the prequestion effect
+    Authors:  Kyle J. St. Hilaire, Jason C. K. Chan, Dahwi Ahn
+    Year:     2023
+    Venue:    Psychonomic Bulletin & Review
+    Category: 02_Cognitive_Science
+    DOI:      10.3758/s13423-023-02353-8
+    Link:     https://doi.org/10.3758/s13423-023-02353-8
+    Free at:  https://link.springer.com/content/pdf/10.3758/s13423-023-02353-8.pdf
+    Save as:  Guessing-as-a-learning-intervention-A-meta-analytic-review-of-the-prequestion-effect-Hilaire.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[39] Initial Practice Performance Moderates the Distributed Practice Effect in Complex Procedural Knowledge
+    Authors:  Sterre K. Ruitenburg, Pieter Guldemont, Paul A. Kirschner, Halszka Jarodzka, Gino Camp
+    Year:     2025
+    Venue:    Applied Cognitive Psychology
+    Category: 02_Cognitive_Science
+    DOI:      10.1002/acp.70032
+    Link:     https://doi.org/10.1002/acp.70032
+    Free at:  https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/acp.70032
+    Save as:  Initial-Practice-Performance-Moderates-the-Distributed-Practice-Effect-in-Complex-Procedural-Knowledge-Ruitenburg.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[40] It matters how to recall – task differences in retrieval practice
+    Authors:  Tino Endres, Lena Kranzdorf, Vivien Schneider, Alexander Renkl
+    Year:     2020
+    Venue:    Instructional Science
+    Category: 02_Cognitive_Science
+    DOI:      10.1007/s11251-020-09526-1
+    Link:     https://doi.org/10.1007/s11251-020-09526-1
+    Free at:  https://link.springer.com/content/pdf/10.1007/s11251-020-09526-1.pdf
+    Save as:  It-matters-how-to-recall-task-differences-in-retrieval-practice-Endres.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[41] Mandatory retrieval test to incentivize retrieval practice of physics principles
+    Authors:  Vegard Gjerde, Martino Marisaldi, Kjellmar Oksavik, K. Olafsson, Harald Spångberg, Bodil Holst
+    Year:     2025
+    Venue:    Physical Review Physics Education Research
+    Category: 02_Cognitive_Science
+    DOI:      10.1103/physrevphyseducres.21.010119
+    Link:     https://doi.org/10.1103/physrevphyseducres.21.010119
+    Free at:  https://link.aps.org/pdf/10.1103/PhysRevPhysEducRes.21.010119
+    Save as:  Mandatory-retrieval-test-to-incentivize-retrieval-practice-of-physics-principles-Gjerde.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[42] Retrieval practice & Bloom’s taxonomy: Do students need fact knowledge before higher order learning?
+    Authors:  Pooja K. Agarwal
+    Year:     2019
+    Venue:    Journal of Educational Psychology
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/edu0000282
+    Link:     https://doi.org/10.1037/edu0000282
+    Free at:  https://doi.org/10.1037/edu0000282
+    Save as:  Retrieval-practice-Blooms-taxonomy-Do-students-need-fact-knowledge-before-higher-order-learning-Agarwal.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[43] Retrieval Practice: A Tool for Teaching the Control-of-Variables Strategy in Science Classrooms?
+    Authors:  Johanna Kranz, Andrea Möller, Katrin Kaufmann, Tobias Tempel
+    Year:     2024
+    Venue:    The Journal of Experimental Education
+    Category: 02_Cognitive_Science
+    DOI:      10.1080/00220973.2024.2392684
+    Link:     https://doi.org/10.1080/00220973.2024.2392684
+    Free at:  https://www.tandfonline.com/doi/pdf/10.1080/00220973.2024.2392684?needAccess=true
+    Save as:  Retrieval-Practice-A-Tool-for-Teaching-the-Control-of-Variables-Strategy-in-Science-Classrooms-Kranz.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[44] Retrieval Practice: Beneficial for All Students or Moderated by Individual Differences?
+    Authors:  Frida Bertilsson, Tova Stenlund, Carola Wiklund-Hörnqvist, Bert Jonsson
+    Year:     2020
+    Venue:    Psychology Learning & Teaching
+    Category: 02_Cognitive_Science
+    DOI:      10.1177/1475725720973494
+    Link:     https://doi.org/10.1177/1475725720973494
+    Free at:  https://journals.sagepub.com/doi/pdf/10.1177/1475725720973494
+    Save as:  Retrieval-Practice-Beneficial-for-All-Students-or-Moderated-by-Individual-Differences-Bertilsson.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[45] Spaced Retrieval Practice Imposes Desirable Difficulty in Calculus Learning
+    Authors:  Keith B. Lyle, Campbell Rightmyer Bego, Patricia A. S. Ralston, Jason C. Immekus
+    Year:     2022
+    Venue:    Educational Psychology Review
+    Category: 02_Cognitive_Science
+    DOI:      10.1007/s10648-022-09677-2
+    Link:     https://doi.org/10.1007/s10648-022-09677-2
+    Free at:  https://link.springer.com/content/pdf/10.1007/s10648-022-09677-2.pdf
+    Save as:  Spaced-Retrieval-Practice-Imposes-Desirable-Difficulty-in-Calculus-Learning-Lyle.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[46] Spacing and Interleaving Effects Require Distinct Theoretical Bases: a Systematic Review Testing the Cognitive Load and Discriminative-Contrast Hypotheses
+    Authors:  Ouhao Chen, Fred G. W. C. Paas, John Sweller
+    Year:     2021
+    Venue:    Educational Psychology Review
+    Category: 02_Cognitive_Science
+    DOI:      10.1007/s10648-021-09613-w
+    Link:     https://doi.org/10.1007/s10648-021-09613-w
+    Free at:  https://link.springer.com/content/pdf/10.1007/s10648-021-09613-w.pdf
+    Save as:  Spacing-and-Interleaving-Effects-Require-Distinct-Theoretical-Bases-a-Systematic-Review-Testing-the-Cognitive-Load-and-Discriminative-Contrast-Hypotheses-Chen.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[47] Testing a weekly utility value intervention in college physics and chemistry courses
+    Authors:  Patrick N. Beymer, Emily Quinn Rosenzweig
+    Year:     2025
+    Venue:    Contemporary Educational Psychology
+    Category: 02_Cognitive_Science
+    DOI:      10.1016/j.cedpsych.2025.102348
+    Link:     https://doi.org/10.1016/j.cedpsych.2025.102348
+    Free at:  https://www.sciencedirect.com/science/article/pii/S0361476X2500013X/pdf
+    Save as:  Testing-a-weekly-utility-value-intervention-in-college-physics-and-chemistry-courses-Beymer.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[48] The benefits of elaborative encoding over retrieval practice for associative learning
+    Authors:  Antônio Jaeger, Thuan Henrique Pedrosa Gomes Martins, João Pedro Parreira Rodrigues, Bruno Felipe Barbosa Muniz, Ana Luísa Santiago da Silveira Fonseca, Ariel de Oliveira Gonçalves
+    Year:     2024
+    Venue:    Memory & Cognition
+    Category: 02_Cognitive_Science
+    DOI:      10.3758/s13421-024-01671-z
+    Link:     https://doi.org/10.3758/s13421-024-01671-z
+    Free at:  https://link.springer.com/content/pdf/10.3758/s13421-024-01671-z.pdf
+    Save as:  The-benefits-of-elaborative-encoding-over-retrieval-practice-for-associative-learning-Jaeger.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[49] The benefits of successive relearning on multiple learning outcomes
+    Authors:  Philip Anthony Higham, Bettina U. Zengel, Laura Bartlett, Julie A. Hadwin
+    Year:     2022
+    Venue:    Journal of Educational Psychology
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/edu0000693
+    Link:     https://doi.org/10.1037/edu0000693
+    Free at:  https://repository.essex.ac.uk/30280/1/EDU-2020-0708_R2_accepted.pdf
+    Save as:  The-benefits-of-successive-relearning-on-multiple-learning-outcomes-Higham.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[50] The coverage of distributed practice and retrieval practice in Flemish and Dutch teacher education textbooks
+    Authors:  Tim Surma, Kristel Vanhoyweghen, Gino Camp, Paul A. Kirschner
+    Year:     2018
+    Venue:    Teaching and Teacher Education
+    Category: 02_Cognitive_Science
+    DOI:      10.1016/j.tate.2018.05.007
+    Link:     https://doi.org/10.1016/j.tate.2018.05.007
+    Free at:  https://www.sciencedirect.com/science/article/pii/S0742051X17320656/pdf
+    Save as:  The-coverage-of-distributed-practice-and-retrieval-practice-in-Flemish-and-Dutch-teacher-education-textbooks-Surma.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[51] The Development of Cognitive Load Theory: Replication Crises and Incorporation of Other Theories Can Lead to Theory Expansion
+    Authors:  John Sweller
+    Year:     2023
+    Venue:    Educational Psychology Review
+    Category: 02_Cognitive_Science
+    DOI:      10.1007/s10648-023-09817-2
+    Link:     https://doi.org/10.1007/s10648-023-09817-2
+    Free at:  https://link.springer.com/content/pdf/10.1007/s10648-023-09817-2.pdf
+    Save as:  The-Development-of-Cognitive-Load-Theory-Replication-Crises-and-Incorporation-of-Other-Theories-Can-Lead-to-Theory-Expansion-Sweller.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[52] The effects of tests on learning and forgetting
+    Authors:  Shana K. Carpenter, Harold Pashler, John T. Wixted, Edward Vul
+    Year:     2008
+    Venue:    Memory & Cognition
+    Category: 02_Cognitive_Science
+    DOI:      10.3758/mc.36.2.438
+    Link:     https://doi.org/10.3758/mc.36.2.438
+    Free at:  https://link.springer.com/content/pdf/10.3758%2FMC.36.2.438.pdf
+    Save as:  The-effects-of-tests-on-learning-and-forgetting-Carpenter.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[53] The Value of Using Tests in Education as Tools for Learning—Not Just for Assessment
+    Authors:  Dillon H. Murphy, Jeri L. Little, Elizabeth Ligon Bjork
+    Year:     2023
+    Venue:    Educational Psychology Review
+    Category: 02_Cognitive_Science
+    DOI:      10.1007/s10648-023-09808-3
+    Link:     https://doi.org/10.1007/s10648-023-09808-3
+    Free at:  https://link.springer.com/content/pdf/10.1007/s10648-023-09808-3.pdf
+    Save as:  The-Value-of-Using-Tests-in-Education-as-Tools-for-Learning-Not-Just-for-Assessment-Murphy.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[54] Utility-value intervention with parents increases students’ STEM preparation and career pursuit
+    Authors:  Christopher S. Rozek, Ryan C. Svoboda, Judith M. Harackiewicz, Chris S. Hulleman, Janet Shibley Hyde
+    Year:     2017
+    Venue:    Proceedings of the National Academy of Sciences
+    Category: 02_Cognitive_Science
+    DOI:      10.1073/pnas.1607386114
+    Link:     https://doi.org/10.1073/pnas.1607386114
+    Free at:  https://pmc.ncbi.nlm.nih.gov/articles/PMC5293025/
+    Save as:  Utility-value-intervention-with-parents-increases-students-STEM-preparation-and-career-pursuit-Rozek.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[55] What can be learned from growth mindset controversies?
+    Authors:  David Scott Yeager, Carol Sorich Dweck
+    Year:     2020
+    Venue:    American Psychologist
+    Category: 02_Cognitive_Science
+    DOI:      10.1037/amp0000794
+    Link:     https://doi.org/10.1037/amp0000794
+    Free at:  https://pmc.ncbi.nlm.nih.gov/articles/PMC8299535/
+    Save as:  What-can-be-learned-from-growth-mindset-controversies-Yeager.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[56] What the Science of Learning Teaches Us About Arithmetic Fluency
+    Authors:  Nicole M. McNeil, Nancy C. Jordan, Alexandria A. Viegut, Daniel Ansari
+    Year:     2025
+    Venue:    Psychological Science in the Public Interest
+    Category: 02_Cognitive_Science
+    DOI:      10.1177/15291006241287726
+    Link:     https://doi.org/10.1177/15291006241287726
+    Free at:  https://www.learningtrajectories.org/documents/1585065549407.pdf
+    Save as:  What-the-Science-of-Learning-Teaches-Us-About-Arithmetic-Fluency-McNeil.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[57] Why does interleaving improve math learning? The contributions of discriminative contrast and distributed practice
+    Authors:  Nathaniel L. Foster, Michael L. Mueller, Christopher A. Was, Katherine A. Rawson, John T. Dunlosky
+    Year:     2019
+    Venue:    Memory & Cognition
+    Category: 02_Cognitive_Science
+    DOI:      10.3758/s13421-019-00918-4
+    Link:     https://doi.org/10.3758/s13421-019-00918-4
+    Free at:  https://link.springer.com/content/pdf/10.3758/s13421-019-00918-4.pdf
+    Save as:  Why-does-interleaving-improve-math-learning-The-contributions-of-discriminative-contrast-and-distributed-practice-Foster.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[58] Active learning increases student performance in science, engineering, and mathematics
+    Authors:  Scott Freeman, Sarah L. Eddy, Miles J. McDonough, Michelle K. Smith, Nnadozie Okoroafor, Hannah Jordt, Mary Pat Wenderoth
+    Year:     2014
+    Venue:    Proceedings of the National Academy of Sciences
+    Category: 03_Learning_Sciences
+    DOI:      10.1073/pnas.1319030111
+    Link:     https://doi.org/10.1073/pnas.1319030111
+    Free at:  https://pmc.ncbi.nlm.nih.gov/articles/PMC4060654/
+    Save as:  Active-learning-increases-student-performance-in-science-engineering-and-mathematics-Freeman.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[59] Do students learn what they teach when generating teaching materials for others? A meta-analysis through the lens of learning by teaching
+    Authors:  Jesús Ribosa, David Durán
+    Year:     2022
+    Venue:    Educational Research Review
+    Category: 03_Learning_Sciences
+    DOI:      10.1016/j.edurev.2022.100475
+    Link:     https://doi.org/10.1016/j.edurev.2022.100475
+    Free at:  https://doi.org/10.1016/j.edurev.2022.100475
+    Save as:  Do-students-learn-what-they-teach-when-generating-teaching-materials-for-others-A-meta-analysis-through-the-lens-of-learning-by-teaching-Ribosa.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[60] Does Instruction-First or Problem-Solving-First Depend on Learners’ Prior Knowledge?
+    Authors:  Cheng-Wen He, Logan Fiorella, Paula P. Lemons
+    Year:     2025
+    Venue:    Educational Psychology Review
+    Category: 03_Learning_Sciences
+    DOI:      10.1007/s10648-025-09993-3
+    Link:     https://doi.org/10.1007/s10648-025-09993-3
+    Free at:  https://link.springer.com/content/pdf/10.1007/s10648-025-09993-3.pdf
+    Save as:  Does-Instruction-First-or-Problem-Solving-First-Depend-on-Learners-Prior-Knowledge-He.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[61] Effects of problem-based learning: a meta-analysis
+    Authors:  Filip J. R. C. Dochy, Mien S. R. Segers, Piet Van den Bossche, David Gijbels
+    Year:     2003
+    Venue:    Learning and Instruction
+    Category: 03_Learning_Sciences
+    DOI:      10.1016/s0959-4752(02)00025-7
+    Link:     https://doi.org/10.1016/s0959-4752(02)00025-7
+    Free at:  https://cris.maastrichtuniversity.nl/en/publications/039416d8-e464-4155-9969-283463eede0b
+    Save as:  Effects-of-problem-based-learning-a-meta-analysis-Dochy.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[62] Encouraging students to explain their ideas when learning mathematics: A psychological perspective
+    Authors:  Bethany Rittle-Johnson
+    Year:     2024
+    Venue:    The Journal of Mathematical Behavior
+    Category: 03_Learning_Sciences
+    DOI:      10.1016/j.jmathb.2024.101192
+    Link:     https://doi.org/10.1016/j.jmathb.2024.101192
+    Free at:  https://www.sciencedirect.com/science/article/pii/S0732312324000695/pdf
+    Save as:  Encouraging-students-to-explain-their-ideas-when-learning-mathematics-A-psychological-perspective-Rittle-Johnson.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[63] Exploring factors influencing the effectiveness of explicit instruction first and problem-solving first approaches
+    Authors:  Ouhao Chen, Slava Kalyuga
+    Year:     2019
+    Venue:    European Journal of Psychology of Education
+    Category: 03_Learning_Sciences
+    DOI:      10.1007/s10212-019-00445-5
+    Link:     https://doi.org/10.1007/s10212-019-00445-5
+    Free at:  https://figshare.com/articles/Exploring_factors_influencing_the_effectiveness_of_explicit_instruction_first_and_problem-solving_first_approaches/12052707
+    Save as:  Exploring-factors-influencing-the-effectiveness-of-explicit-instruction-first-and-problem-solving-first-approaches-Chen.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[64] Instructional Complexity and the Science to Constrain It
+    Authors:  Kenneth R. Koedinger, Julie L. Booth, David Klahr
+    Year:     2013
+    Venue:    Science
+    Category: 03_Learning_Sciences
+    DOI:      10.1126/science.1238056
+    Link:     https://doi.org/10.1126/science.1238056
+    Free at:  https://doi.org/10.1184/r1/6614567
+    Save as:  Instructional-Complexity-and-the-Science-to-Constrain-It-Koedinger.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[65] Is the doer effect a causal relationship? how can we tell and why it's important
+    Authors:  Kenneth R. Koedinger, Elizabeth A. McLaughlin, Julianna Zhuxin Jia, Norman L. Bier
+    Year:     2016
+    Venue:    International Conference on Learning Analytics and Knowledge (LAK)
+    Category: 03_Learning_Sciences
+    DOI:      10.1145/2883851.2883957
+    Link:     https://doi.org/10.1145/2883851.2883957
+    Free at:  https://dl.acm.org/ft_gateway.cfm?id=2883957&type=pdf
+    Save as:  Is-the-doer-effect-a-causal-relationship-how-can-we-tell-and-why-its-important-Koedinger.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[66] Learning by Preparing-to-Teach and Teaching: A Meta-Analysis
+    Authors:  Keiichi Kobayashi
+    Year:     2018
+    Venue:    Japanese Psychological Research
+    Category: 03_Learning_Sciences
+    DOI:      10.1111/jpr.12221
+    Link:     https://doi.org/10.1111/jpr.12221
+    Free at:  https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jpr.12221
+    Save as:  Learning-by-Preparing-to-Teach-and-Teaching-A-Meta-Analysis-Kobayashi.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[67] Learning from human tutoring
+    Authors:  Michelene T. H. Chi, Stephanie Ann Siler, Heisawn Jeong, Takashi Yamauchi, Robert G. M. Hausmann
+    Year:     2001
+    Venue:    Cognitive Science
+    Category: 03_Learning_Sciences
+    DOI:      10.1207/s15516709cog2504_1
+    Link:     https://doi.org/10.1207/s15516709cog2504_1
+    Free at:  https://onlinelibrary.wiley.com/doi/pdfdirect/10.1207/s15516709cog2504_1
+    Save as:  Learning-from-human-tutoring-Chi.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[68] Long-term effects of metacognitive strategy instruction on student academic performance: A meta-analysis
+    Authors:  Hester de Boer, Anouk S. Donker, Danny D.N.M. Kostons, Greetje P.C. van der Werf
+    Year:     2018
+    Venue:    Educational Research Review
+    Category: 03_Learning_Sciences
+    DOI:      10.1016/j.edurev.2018.03.002
+    Link:     https://doi.org/10.1016/j.edurev.2018.03.002
+    Free at:  https://www.sciencedirect.com/science/article/pii/S1747938X18301374
+    Save as:  Long-term-effects-of-metacognitive-strategy-instruction-on-student-academic-performance-A-meta-analysis-de-Boer.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[69] Making Sense of Generative Learning
+    Authors:  Logan Fiorella
+    Year:     2023
+    Venue:    Educational Psychology Review
+    Category: 03_Learning_Sciences
+    DOI:      10.1007/s10648-023-09769-7
+    Link:     https://doi.org/10.1007/s10648-023-09769-7
+    Free at:  https://link.springer.com/content/pdf/10.1007/s10648-023-09769-7.pdf
+    Save as:  Making-Sense-of-Generative-Learning-Fiorella.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[70] The effect of contrasting cases during problem solving prior to and after instruction
+    Authors:  Katharina Loibl, Marcel Tillema, Nikol Rummel, Tamara van Gog
+    Year:     2020
+    Venue:    Instructional Science
+    Category: 03_Learning_Sciences
+    DOI:      10.1007/s11251-020-09504-7
+    Link:     https://doi.org/10.1007/s11251-020-09504-7
+    Free at:  https://link.springer.com/content/pdf/10.1007/s11251-020-09504-7.pdf
+    Save as:  The-effect-of-contrasting-cases-during-problem-solving-prior-to-and-after-instruction-Loibl.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[71] The Role of Explanation in Discovery and Generalization: Evidence From Category Learning
+    Authors:  Joseph Jay Williams, Tania Lombrozo
+    Year:     2010
+    Venue:    Cognitive Science
+    Category: 03_Learning_Sciences
+    DOI:      10.1111/j.1551-6709.2010.01113.x
+    Link:     https://doi.org/10.1111/j.1551-6709.2010.01113.x
+    Free at:  https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1551-6709.2010.01113.x
+    Save as:  The-Role-of-Explanation-in-Discovery-and-Generalization-Evidence-From-Category-Learning-Williams.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[72] THE ROLE OF TUTORING IN PROBLEM SOLVING
+    Authors:  David J. Wood, Jerome S. Bruner, Gail S. Ross
+    Year:     1976
+    Venue:    Journal of Child Psychology and Psychiatry
+    Category: 03_Learning_Sciences
+    DOI:      10.1111/j.1469-7610.1976.tb00381.x
+    Link:     https://doi.org/10.1111/j.1469-7610.1976.tb00381.x
+    Free at:  https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1469-7610.1976.tb00381.x
+    Save as:  THE-ROLE-OF-TUTORING-IN-PROBLEM-SOLVING-Wood.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[73] When Does Learning by Non-interactive Teaching Work? A Large-Scale Analysis of Learner Characteristics in a Classroom Setting
+    Authors:  Andreas Lachner, Heike Russ, Nicolas Hübner, Leonie Sibley, Katharina Scheiter
+    Year:     2025
+    Venue:    Educational Psychology Review
+    Category: 03_Learning_Sciences
+    DOI:      10.1007/s10648-025-10060-0
+    Link:     https://doi.org/10.1007/s10648-025-10060-0
+    Free at:  https://link.springer.com/content/pdf/10.1007/s10648-025-10060-0.pdf
+    Save as:  When-Does-Learning-by-Non-interactive-Teaching-Work-A-Large-Scale-Analysis-of-Learner-Characteristics-in-a-Classroom-Setting-Lachner.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[74] When is PBL More Effective? A Meta-synthesis of Meta-analyses Comparing PBL to Conventional Classrooms
+    Authors:  Johannes Ströbel, Angela van Barneveld
+    Year:     2009
+    Venue:    Interdisciplinary Journal of Problem-based Learning
+    Category: 03_Learning_Sciences
+    DOI:      10.7771/1541-5015.1046
+    Link:     https://doi.org/10.7771/1541-5015.1046
+    Free at:  https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=1046&context=ijpbl
+    Save as:  When-is-PBL-More-Effective-A-Meta-synthesis-of-Meta-analyses-Comparing-PBL-to-Conventional-Classrooms-Strobel.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[75] When Problem Solving Followed by Instruction Works: Evidence for Productive Failure
+    Authors:  Tanmay Sinha, Manu Kapur
+    Year:     2021
+    Venue:    Review of Educational Research
+    Category: 03_Learning_Sciences
+    DOI:      10.3102/00346543211019105
+    Link:     https://doi.org/10.3102/00346543211019105
+    Free at:  https://journals.sagepub.com/doi/pdf/10.3102/00346543211019105
+    Save as:  When-Problem-Solving-Followed-by-Instruction-Works-Evidence-for-Productive-Failure-Sinha.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[76] Why Minimal Guidance During Instruction Does Not Work: An Analysis of the Failure of Constructivist, Discovery, Problem-Based, Experiential, and Inquiry-Based Teaching
+    Authors:  Paul A. Kirschner, John Sweller, Richard E. Clark
+    Year:     2006
+    Venue:    Educational Psychologist
+    Category: 03_Learning_Sciences
+    DOI:      10.1207/s15326985ep4102_1
+    Link:     https://doi.org/10.1207/s15326985ep4102_1
+    Free at:  https://www.tandfonline.com/doi/pdf/10.1207/s15326985ep4102_1?needAccess=true&role=button
+    Save as:  Why-Minimal-Guidance-During-Instruction-Does-Not-Work-An-Analysis-of-the-Failure-of-Constructivist-Discovery-Problem-Based-Experiential-and-Inquiry-Based-Teaching-Kirschner.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[77] A meta-analysis of the effectiveness of intelligent tutoring systems on college students’ academic learning
+    Authors:  Saiying Steenbergen-Hu, Harris Cooper
+    Year:     2014
+    Venue:    Journal of Educational Psychology
+    Category: 04_AI_in_Education
+    DOI:      10.1037/a0034752
+    Link:     https://doi.org/10.1037/a0034752
+    Free at:  http://hdl.handle.net/10161/9536
+    Save as:  A-meta-analysis-of-the-effectiveness-of-intelligent-tutoring-systems-on-college-students-academic-learning-Steenbergen-Hu.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[78] A Systematic Review of Automatic Question Generation for Educational Purposes
+    Authors:  Ghader Reda Kurdi, Jared Leo, Bijan Parsia, Ulrike Sattler, Salam Al-E’mari
+    Year:     2019
+    Venue:    International Journal of Artificial Intelligence in Education
+    Category: 04_AI_in_Education
+    DOI:      10.1007/s40593-019-00186-y
+    Link:     https://doi.org/10.1007/s40593-019-00186-y
+    Free at:  https://link.springer.com/content/pdf/10.1007/s40593-019-00186-y.pdf
+    Save as:  A-Systematic-Review-of-Automatic-Question-Generation-for-Educational-Purposes-Kurdi.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[79] AI makes you smarter but none the wiser: The disconnect between performance and metacognition
+    Authors:  Daniela Fernandes, Steeven Villa, Salla Nicholls, Otso Haavisto, Daniel Buschek, Albrecht Schmidt, Thomas Kosch, Chenxinran Shen et al.
+    Year:     2025
+    Venue:    Computers in Human Behavior
+    Category: 04_AI_in_Education
+    DOI:      10.1016/j.chb.2025.108779
+    Link:     https://doi.org/10.1016/j.chb.2025.108779
+    Free at:  https://arxiv.org/pdf/2409.16708
+    Save as:  AI-makes-you-smarter-but-none-the-wiser-The-disconnect-between-performance-and-metacognition-Fernandes.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[80] Augmentation or Erosion? Regulating Cognitive Offloading in Generative AI-Supported STEM Learning
+    Authors:  Daiki Nakamura
+    Year:     2026
+    Venue:    Educational Psychology Review
+    Category: 04_AI_in_Education
+    DOI:      10.1007/s10648-026-10224-6
+    Link:     https://doi.org/10.1007/s10648-026-10224-6
+    Free at:  https://link.springer.com/content/pdf/10.1007/s10648-026-10224-6.pdf
+    Save as:  Augmentation-or-Erosion-Regulating-Cognitive-Offloading-in-Generative-AI-Supported-STEM-Learning-Nakamura.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[81] Automatic item generation in various STEM subjects using large language model prompting
+    Authors:  Kuang Wen Chan, Farhan Ali, Joonhyeong Park, Kah Shen Brandon Sham, Erdalyn Yeh Thong Tan, Francis Woon Chien Chong, Kun Qian, Guan Kheng Sze
+    Year:     2024
+    Venue:    Computers and Education: Artificial Intelligence
+    Category: 04_AI_in_Education
+    DOI:      10.1016/j.caeai.2024.100344
+    Link:     https://doi.org/10.1016/j.caeai.2024.100344
+    Free at:  https://doi.org/10.1016/j.caeai.2024.100344
+    Save as:  Automatic-item-generation-in-various-STEM-subjects-using-large-language-model-prompting-Chan.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[82] ChatGPT as a cognitive crutch: Evidence from a randomized controlled trial on knowledge retention
+    Authors:  André Barcauí
+    Year:     2025
+    Venue:    Social Sciences & Humanities Open
+    Category: 04_AI_in_Education
+    DOI:      10.1016/j.ssaho.2025.102287
+    Link:     https://doi.org/10.1016/j.ssaho.2025.102287
+    Free at:  https://doi.org/10.1016/j.ssaho.2025.102287
+    Save as:  ChatGPT-as-a-cognitive-crutch-Evidence-from-a-randomized-controlled-trial-on-knowledge-retention-Barcaui.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[83] Comparing the quality of human and ChatGPT feedback of students’ writing
+    Authors:  Jacob Steiss, Tamara Powell Tate, Steve Graham, Jazmin Cruz, Michael A. Hebert, Jiali Wang, Youngsun Moon, Waverly Tseng et al.
+    Year:     2024
+    Venue:    Learning and Instruction
+    Category: 04_AI_in_Education
+    DOI:      10.1016/j.learninstruc.2024.101894
+    Link:     https://doi.org/10.1016/j.learninstruc.2024.101894
+    Free at:  https://doi.org/10.1016/j.learninstruc.2024.101894
+    Save as:  Comparing-the-quality-of-human-and-ChatGPT-feedback-of-students-writing-Steiss.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[84] Designing AI systems to support a productive-failure-based learning: insights from adult learners on AI applications and AI system design principles
+    Authors:  Jinhee Kim, Xi Lin, Seongryeong Yu, Rita Detrick
+    Year:     2026
+    Venue:    Educational Technology Research and Development
+    Category: 04_AI_in_Education
+    DOI:      10.1007/s11423-026-10655-6
+    Link:     https://doi.org/10.1007/s11423-026-10655-6
+    Free at:  https://link.springer.com/content/pdf/10.1007/s11423-026-10655-6.pdf
+    Save as:  Designing-AI-systems-to-support-a-productive-failure-based-learning-insights-from-adult-learners-on-AI-applications-and-AI-system-design-principles-Kim.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[85] Does ChatGPT enhance student learning? A systematic review and meta-analysis of experimental studies
+    Authors:  Ruiqi Deng, Jiang Maoli, Xinlu Yu, Yuyan Lu, Shasha Liu
+    Year:     2024
+    Venue:    Computers & Education
+    Category: 04_AI_in_Education
+    DOI:      10.1016/j.compedu.2024.105224
+    Link:     https://doi.org/10.1016/j.compedu.2024.105224
+    Free at:  https://www.sciencedirect.com/science/article/pii/S0360131524002380/pdf
+    Save as:  Does-ChatGPT-enhance-student-learning-A-systematic-review-and-meta-analysis-of-experimental-studies-Deng.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[86] Does Generative AI Narrow Education-Based Productivity Gaps? Evidence from a Randomized Experiment
+    Authors:  Guillermo Cruces, Diego Fernández Meijide, Sebastián Galiani, Ramiro H. Gálvez, María Cristina Lombardi
+    Year:     2026
+    Venue:    National Bureau of Economic Research
+    Category: 04_AI_in_Education
+    DOI:      10.3386/w34851
+    Link:     https://doi.org/10.3386/w34851
+    Free at:  https://doi.org/10.3386/w34851
+    Save as:  Does-Generative-AI-Narrow-Education-Based-Productivity-Gaps-Evidence-from-a-Randomized-Experiment-Cruces.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[87] Enhancing School Students’ Self-Regulated Learning through Generative AI Support: A Randomized Controlled Trial
+    Authors:  Tim Fütterer, Lisa Bardach, Jochen Kühn, Stefan Keller, Peter H. Gerjets
+    Year:     2026
+    Venue:    Educational Psychology Review
+    Category: 04_AI_in_Education
+    DOI:      10.1007/s10648-026-10133-8
+    Link:     https://doi.org/10.1007/s10648-026-10133-8
+    Free at:  https://link.springer.com/content/pdf/10.1007/s10648-026-10133-8.pdf
+    Save as:  Enhancing-School-Students-Self-Regulated-Learning-through-Generative-AI-Support-A-Randomized-Controlled-Trial-Futterer.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[88] From Design to Implementation to Practice a Learning by Teaching System: Betty’s Brain
+    Authors:  Gautam Biswas, James R. Segedy, Kritya Bunchongchit
+    Year:     2015
+    Venue:    International Journal of Artificial Intelligence in Education
+    Category: 04_AI_in_Education
+    DOI:      10.1007/s40593-015-0057-9
+    Link:     https://doi.org/10.1007/s40593-015-0057-9
+    Free at:  https://link.springer.com/content/pdf/10.1007/s40593-015-0057-9.pdf
+    Save as:  From-Design-to-Implementation-to-Practice-a-Learning-by-Teaching-System-Bettys-Brain-Biswas.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[89] Help Helps, But Only So Much: Research on Help Seeking with Intelligent Tutoring Systems
+    Authors:  Vincent A. W. M. M. Aleven, Ido Roll, Bruce M. McLaren, Kenneth R. Koedinger
+    Year:     2016
+    Venue:    International Journal of Artificial Intelligence in Education
+    Category: 04_AI_in_Education
+    DOI:      10.1007/s40593-015-0089-1
+    Link:     https://doi.org/10.1007/s40593-015-0089-1
+    Free at:  https://link.springer.com/content/pdf/10.1007%2Fs40593-015-0089-1.pdf
+    Save as:  Help-Helps-But-Only-So-Much-Research-on-Help-Seeking-with-Intelligent-Tutoring-Systems-Aleven.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[90] How does artificial intelligence compare to human feedback? A meta-analysis of performance, feedback perception, and learning dispositions
+    Authors:  Rogers Kaliisa, Kamila Misiejuk, Sonsoles López-Pernas, Mohammed Saqr
+    Year:     2025
+    Venue:    Educational Psychology
+    Category: 04_AI_in_Education
+    DOI:      10.1080/01443410.2025.2553639
+    Link:     https://doi.org/10.1080/01443410.2025.2553639
+    Free at:  https://www.tandfonline.com/doi/pdf/10.1080/01443410.2025.2553639?needAccess=true
+    Save as:  How-does-artificial-intelligence-compare-to-human-feedback-A-meta-analysis-of-performance-feedback-perception-and-learning-dispositions-Kaliisa.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[91] Making AI Tutoring Productive: Evidence from a Mastery-Based Math Practice Experiment
+    Authors:  Philip Oreopoulos, Michael Liut, Alp Sungu, Nina Low
+    Year:     2026
+    Venue:    National Bureau of Economic Research
+    Category: 04_AI_in_Education
+    DOI:      10.3386/w35621
+    Link:     https://doi.org/10.3386/w35621
+    Free at:  https://doi.org/10.3386/w35621
+    Save as:  Making-AI-Tutoring-Productive-Evidence-from-a-Mastery-Based-Math-Practice-Experiment-Oreopoulos.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[92] Math Education With Large Language Models: Peril or Promise?
+    Authors:  Harsh Kumar, David M. Rothschild, Daniel G. Goldstein, Jake M. Hofman
+    Year:     2025
+    Venue:    Lecture Notes in Computer Science
+    Category: 04_AI_in_Education
+    DOI:      10.2139/ssrn.4641653
+    Link:     https://doi.org/10.2139/ssrn.4641653
+    Free at:  https://doi.org/10.2139/ssrn.4641653
+    Save as:  Math-Education-With-Large-Language-Models-Peril-or-Promise-Kumar.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[93] One Click Away: AI Tutoring with Khanmigo in a Two-Year School Experiment
+    Authors:  Philip Oreopoulos, Nina Low
+    Year:     2026
+    Venue:    National Bureau of Economic Research
+    Category: 04_AI_in_Education
+    DOI:      10.3386/w35620
+    Link:     https://doi.org/10.3386/w35620
+    Free at:  https://doi.org/10.3386/w35620
+    Save as:  One-Click-Away-AI-Tutoring-with-Khanmigo-in-a-Two-Year-School-Experiment-Oreopoulos.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[94] QuizBot: A Dialogue-based Adaptive Learning System for Factual Knowledge
+    Authors:  Sherry Ruan, Liwei Jiang, Justin Xu, Bryce Joe-Kun Tham, Zhengneng Qiu, Yeshuang Zhu, Elizabeth L. Murnane, Emma Brunskill et al.
+    Year:     2019
+    Venue:    CHI Conference on Human Factors in Computing Systems
+    Category: 04_AI_in_Education
+    DOI:      10.1145/3290605.3300587
+    Link:     https://doi.org/10.1145/3290605.3300587
+    Free at:  https://dl.acm.org/doi/pdf/10.1145/3290605.3300587
+    Save as:  QuizBot-A-Dialogue-based-Adaptive-Learning-System-for-Factual-Knowledge-Ruan.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[95] Reinforcement Learning for the Adaptive Scheduling of Educational Activities
+    Authors:  Jonathan Bassen, Bharathan Balaji, Michael Schaarschmidt, Candace Thille, Jay Painter, Dawn M. Zimmaro, Alex Games, Ethan Fast et al.
+    Year:     2020
+    Venue:    CHI Conference on Human Factors in Computing Systems
+    Category: 04_AI_in_Education
+    DOI:      10.1145/3313831.3376518
+    Link:     https://doi.org/10.1145/3313831.3376518
+    Free at:  https://dl.acm.org/doi/pdf/10.1145/3313831.3376518
+    Save as:  Reinforcement-Learning-for-the-Adaptive-Scheduling-of-Educational-Activities-Bassen.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[96] The ASSISTments Ecosystem: Building a Platform that Brings Scientists and Teachers Together for Minimally Invasive Research on Human Learning and Teaching
+    Authors:  Neil Thomas Heffernan III, Cristina Heffernan
+    Year:     2014
+    Venue:    International Journal of Artificial Intelligence in Education
+    Category: 04_AI_in_Education
+    DOI:      10.1007/s40593-014-0024-x
+    Link:     https://doi.org/10.1007/s40593-014-0024-x
+    Free at:  https://link.springer.com/content/pdf/10.1007%2Fs40593-014-0024-x.pdf
+    Save as:  The-ASSISTments-Ecosystem-Building-a-Platform-that-Brings-Scientists-and-Teachers-Together-for-Minimally-Invasive-Research-on-Human-Learning-and-Teaching-Heffernan.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[97] Using LLMs to bring evidence-based feedback into the classroom: AI-generated feedback increases secondary students’ text revision, motivation, and positive emotions
+    Authors:  Jennifer Meyer, Thorben Jansen, Ronja Schiller, Lucas Wilhelm Liebenow, Marlene Steinbach, Andrea Horbach, Johanna Fleckenstein
+    Year:     2023
+    Venue:    Computers and Education: Artificial Intelligence
+    Category: 04_AI_in_Education
+    DOI:      10.1016/j.caeai.2023.100199
+    Link:     https://doi.org/10.1016/j.caeai.2023.100199
+    Free at:  https://www.sciencedirect.com/science/article/pii/S2666920X23000784/pdf
+    Save as:  Using-LLMs-to-bring-evidence-based-feedback-into-the-classroom-AI-generated-feedback-increases-secondary-students-text-revision-motivation-and-positive-emotions-Meyer.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[98] Where’s the Reward?
+    Authors:  Shayan Doroudi, Vincent A. W. M. M. Aleven, Emma Brunskill
+    Year:     2019
+    Venue:    International Journal of Artificial Intelligence in Education
+    Category: 04_AI_in_Education
+    DOI:      10.1007/s40593-019-00187-x
+    Link:     https://doi.org/10.1007/s40593-019-00187-x
+    Free at:  https://doi.org/10.1007/s40593-019-00187-x
+    Save as:  Wheres-the-Reward-Doroudi.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[99] A meta-analysis of the experimental evidence on the near- and far-transfer effects among children’s executive function skills
+    Authors:  Réka Kassai, Judit Futó, Zsolt Demetrovics, Zsófia K. Takács
+    Year:     2019
+    Venue:    Psychological Bulletin
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1037/bul0000180
+    Link:     https://doi.org/10.1037/bul0000180
+    Free at:  https://doi.org/10.1037/bul0000180
+    Save as:  A-meta-analysis-of-the-experimental-evidence-on-the-near-and-far-transfer-effects-among-childrens-executive-function-skills-Kassai.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[100] Analogical problem solving
+    Authors:  Mary L. Gick, Keith James Holyoak
+    Year:     1980
+    Venue:    Cognitive Psychology
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1016/0010-0285(80)90013-4
+    Link:     https://doi.org/10.1016/0010-0285(80)90013-4
+    Free at:  https://deepblue.lib.umich.edu/bitstream/2027.42/23210/1/0000139.pdf
+    Save as:  Analogical-problem-solving-Gick.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[101] Analogical Reasoning in the Classroom: Insights From Cognitive Science
+    Authors:  Michael S. Vendetti, Bryan J. Matlen, Lindsey Engle Richland, Silvia A. Bunge
+    Year:     2015
+    Venue:    Mind Brain and Education
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1111/mbe.12080
+    Link:     https://doi.org/10.1111/mbe.12080
+    Free at:  https://escholarship.org/content/qt5019j24r/qt5019j24r.pdf
+    Save as:  Analogical-Reasoning-in-the-Classroom-Insights-From-Cognitive-Science-Vendetti.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[102] Bilingualism, like other types of brain training, does not produce far transfer: It all fits together
+    Authors:  Kenneth R. Paap, John Majoubi, Nithyasri Balakrishnan, Regina T. Anders-Jefferson
+    Year:     2024
+    Venue:    International Journal of Bilingualism
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1177/13670069231214599
+    Link:     https://doi.org/10.1177/13670069231214599
+    Free at:  https://journals.sagepub.com/doi/pdf/10.1177/13670069231214599?download=true
+    Save as:  Bilingualism-like-other-types-of-brain-training-does-not-produce-far-transfer-It-all-fits-together-Paap.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[103] Do “Brain-Training” Programs Work?
+    Authors:  Daniel J. Simons, Walter R. Boot, Neil H. Charness, Susan Elizabeth Gathercole, Christopher F. Chabris, David Zachary Hambrick, Elizabeth A. L. Stine-Morrow
+    Year:     2016
+    Venue:    Psychological Science in the Public Interest
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1177/1529100616661983
+    Link:     https://doi.org/10.1177/1529100616661983
+    Free at:  https://doi.org/10.17605/osf.io/ngycq
+    Save as:  Do-Brain-Training-Programs-Work-Simons.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[104] Effects of retrieval practice on retention and application of complex educational concepts
+    Authors:  Daniel Corral, Shana K. Carpenter
+    Year:     2025
+    Venue:    Learning and Instruction
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1016/j.learninstruc.2025.102219
+    Link:     https://doi.org/10.1016/j.learninstruc.2025.102219
+    Free at:  https://doi.org/10.1016/j.learninstruc.2025.102219
+    Save as:  Effects-of-retrieval-practice-on-retention-and-application-of-complex-educational-concepts-Corral.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[105] How variability shapes learning and generalization
+    Authors:  Limor Raviv, Gary Lupyan, C. Shawn Green
+    Year:     2022
+    Venue:    Trends in Cognitive Sciences
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1016/j.tics.2022.03.007
+    Link:     https://doi.org/10.1016/j.tics.2022.03.007
+    Free at:  https://www.sciencedirect.com/science/article/am/pii/S1364661322000651
+    Save as:  How-variability-shapes-learning-and-generalization-Raviv.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[106] Improving fluid intelligence with training on working memory
+    Authors:  Susanne M. Jaeggi, Martin Buschkuehl, John Jonides, Walter J. Perrig
+    Year:     2008
+    Venue:    Proceedings of the National Academy of Sciences
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1073/pnas.0801268105
+    Link:     https://doi.org/10.1073/pnas.0801268105
+    Free at:  https://pmc.ncbi.nlm.nih.gov/articles/PMC2383929/
+    Save as:  Improving-fluid-intelligence-with-training-on-working-memory-Jaeggi.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[107] Schema abstraction with productive failure and analogical comparison: Learning designs for far across domain transfer
+    Authors:  Michael J. Jacobson, Micah B. Goldwater, Lina Markauskaitė, Polly K. Lai, Manu Kapur, Gareth Roberts, Courtney Bryce Hilton
+    Year:     2019
+    Venue:    Learning and Instruction
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1016/j.learninstruc.2019.101222
+    Link:     https://doi.org/10.1016/j.learninstruc.2019.101222
+    Free at:  https://ses.library.usyd.edu.au/bitstream/2123/29525/1/Jacobson%20et%20al.%202020_JLI_Proof.pdf
+    Save as:  Schema-abstraction-with-productive-failure-and-analogical-comparison-Learning-designs-for-far-across-domain-transfer-Jacobson.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[108] Schema induction and analogical transfer
+    Authors:  Mary L. Gick, Keith James Holyoak
+    Year:     1983
+    Venue:    Cognitive Psychology
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1016/0010-0285(83)90002-6
+    Link:     https://doi.org/10.1016/0010-0285(83)90002-6
+    Free at:  https://deepblue.lib.umich.edu/bitstream/2027.42/25331/1/0000776.pdf
+    Save as:  Schema-induction-and-analogical-transfer-Gick.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[109] The cognitive benefits of learning computer programming: A meta-analysis of transfer effects
+    Authors:  Ronny Scherer, Fazilat Siddiq, Bárbara Sánchez Viveros
+    Year:     2019
+    Venue:    Journal of Educational Psychology
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1037/edu0000314
+    Link:     https://doi.org/10.1037/edu0000314
+    Free at:  https://hdl.handle.net/11250/2639856
+    Save as:  The-cognitive-benefits-of-learning-computer-programming-A-meta-analysis-of-transfer-effects-Scherer.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[110] The effects of retrieval versus study on analogical problem solving
+    Authors:  Daniel Corral, Shana K. Carpenter, Kyle J. St. Hilaire
+    Year:     2023
+    Venue:    Psychonomic Bulletin & Review
+    Category: 05_Transfer_of_Learning
+    DOI:      10.3758/s13423-023-02268-4
+    Link:     https://doi.org/10.3758/s13423-023-02268-4
+    Free at:  https://link.springer.com/content/pdf/10.3758/s13423-023-02268-4.pdf
+    Save as:  The-effects-of-retrieval-versus-study-on-analogical-problem-solving-Corral.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[111] The Equivalence of Learning Paths in Early Science Instruction: Effects of Direct Instruction and Discovery Learning
+    Authors:  David Klahr, Milena K. Nigam
+    Year:     2004
+    Venue:    Psychological Science
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1111/j.0956-7976.2004.00737.x
+    Link:     https://doi.org/10.1111/j.0956-7976.2004.00737.x
+    Free at:  https://doi.org/10.1184/r1/6618542
+    Save as:  The-Equivalence-of-Learning-Paths-in-Early-Science-Instruction-Effects-of-Direct-Instruction-and-Discovery-Learning-Klahr.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[112] The optimal learning strategy depends on learning goals and processes: Retrieval practice versus worked examples
+    Authors:  Darren Jian Sheng Yeo, Lisa K. Fazio
+    Year:     2019
+    Venue:    Journal of Educational Psychology
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1037/edu0000268
+    Link:     https://doi.org/10.1037/edu0000268
+    Free at:  https://dr.ntu.edu.sg/bitstream/10356/144054/2/Yeo_Fazio_2019_JEduPsych.pdf
+    Save as:  The-optimal-learning-strategy-depends-on-learning-goals-and-processes-Retrieval-practice-versus-worked-examples-Yeo.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[113] The Use of Concrete Examples Enhances the Learning of Abstract Concepts: A Replication Study
+    Authors:  Alexia Micallef, Philip Mark Newton
+    Year:     2022
+    Venue:    Teaching of Psychology
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1177/00986283211058069
+    Link:     https://doi.org/10.1177/00986283211058069
+    Free at:  https://journals.sagepub.com/doi/pdf/10.1177/00986283211058069
+    Save as:  The-Use-of-Concrete-Examples-Enhances-the-Learning-of-Abstract-Concepts-A-Replication-Study-Micallef.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[114] Toward a Science of Effective Cognitive Training
+    Authors:  Claire Rosalie Smid, Julia Karbach, Nikolaus Steinbeis
+    Year:     2020
+    Venue:    Current Directions in Psychological Science
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1177/0963721420951599
+    Link:     https://doi.org/10.1177/0963721420951599
+    Free at:  https://journals.sagepub.com/doi/pdf/10.1177/0963721420951599
+    Save as:  Toward-a-Science-of-Effective-Cognitive-Training-Smid.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[115] Variability of worked examples and transfer of geometrical problem-solving skills: A cognitive-load approach
+    Authors:  Fred G. W. C. Paas, Jeroen J. G. van Merriënboer
+    Year:     1994
+    Venue:    Journal of Educational Psychology
+    Category: 05_Transfer_of_Learning
+    DOI:      10.1037/0022-0663.86.1.122
+    Link:     https://doi.org/10.1037/0022-0663.86.1.122
+    Free at:  https://research.utwente.nl/en/publications/2d6638b5-8bab-4e84-b5c5-bfd652cc0bd1
+    Save as:  Variability-of-worked-examples-and-transfer-of-geometrical-problem-solving-skills-A-cognitive-load-approach-Paas.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[116] A meta-analysis of teaching and learning computer programming: Effective instructional approaches and conditions
+    Authors:  Ronny Scherer, Fazilat Siddiq, Bárbara Sánchez Viveros
+    Year:     2020
+    Venue:    Computers in Human Behavior
+    Category: 06_Educational_Methods
+    DOI:      10.1016/j.chb.2020.106349
+    Link:     https://doi.org/10.1016/j.chb.2020.106349
+    Free at:  https://www.sciencedirect.com/science/article/pii/S0747563220301023?via%3Dihub
+    Save as:  A-meta-analysis-of-teaching-and-learning-computer-programming-Effective-instructional-approaches-and-conditions-Scherer.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[117] A Review of Worked Examples in Programming Activities
+    Authors:  Kasia Müldner, Jay Jennings, Veronica Chiarelli
+    Year:     2022
+    Venue:    ACM Transactions on Computing Education
+    Category: 06_Educational_Methods
+    DOI:      10.1145/3560266
+    Link:     https://doi.org/10.1145/3560266
+    Free at:  https://dl.acm.org/doi/pdf/10.1145/3560266
+    Save as:  A-Review-of-Worked-Examples-in-Programming-Activities-Muldner.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[118] A scalable approach to high-impact tutoring for young readers
+    Authors:  Kalena E. Cortes, Karen Kortecamp, Susanna Loeb, Carly D. Robinson
+    Year:     2024
+    Venue:    Learning and Instruction
+    Category: 06_Educational_Methods
+    DOI:      10.1016/j.learninstruc.2024.102021
+    Link:     https://doi.org/10.1016/j.learninstruc.2024.102021
+    Free at:  https://www.sciencedirect.com/science/article/pii/S0959475224001488/pdf
+    Save as:  A-scalable-approach-to-high-impact-tutoring-for-young-readers-Cortes.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[119] Developing Personalized Education: A Dynamic Framework
+    Authors:  Leonard Tetzlaff, Florian Schmiedek, Garvin Brod
+    Year:     2020
+    Venue:    Educational Psychology Review
+    Category: 06_Educational_Methods
+    DOI:      10.1007/s10648-020-09570-w
+    Link:     https://doi.org/10.1007/s10648-020-09570-w
+    Free at:  https://link.springer.com/content/pdf/10.1007/s10648-020-09570-w.pdf
+    Save as:  Developing-Personalized-Education-A-Dynamic-Framework-Tetzlaff.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[120] Experimental evidence on learning using low-tech when school is out
+    Authors:  Noam Angrist, Peter Bergman, Moitshepi Matsheng
+    Year:     2022
+    Venue:    Nature Human Behaviour
+    Category: 06_Educational_Methods
+    DOI:      10.1038/s41562-022-01381-z
+    Link:     https://doi.org/10.1038/s41562-022-01381-z
+    Free at:  https://www.nature.com/articles/s41562-022-01381-z.pdf
+    Save as:  Experimental-evidence-on-learning-using-low-tech-when-school-is-out-Angrist.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[121] From Proof of Concept to Scalable Policies: Challenges and Solutions, with an Application
+    Authors:  Abhijit Banerjee, Rukmini Banerji, James N. Berry, Esther Duflo, Harini Kannan, Shobhini Mukerji, Marc Shotland, Michael F. Walton
+    Year:     2017
+    Venue:    The Journal of Economic Perspectives
+    Category: 06_Educational_Methods
+    DOI:      10.1257/jep.31.4.73
+    Link:     https://doi.org/10.1257/jep.31.4.73
+    Free at:  https://www.nber.org/papers/w22931.pdf
+    Save as:  From-Proof-of-Concept-to-Scalable-Policies-Challenges-and-Solutions-with-an-Application-Banerjee.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[122] Not Too Late: Improving Academic Outcomes among Adolescents
+    Authors:  Jonathan Guryan, Jens Ludwig, Monica P. Bhatt, Philip J. Cook, Jonathan M.V. Davis, Kenneth A. Dodge, George Farkas, Roland G. Fryer et al.
+    Year:     2023
+    Venue:    American Economic Review
+    Category: 06_Educational_Methods
+    DOI:      10.1257/aer.20210434
+    Link:     https://doi.org/10.1257/aer.20210434
+    Free at:  https://www.nber.org/papers/w28531.pdf
+    Save as:  Not-Too-Late-Improving-Academic-Outcomes-among-Adolescents-Guryan.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[123] Reducing withdrawal and failure rates in introductory programming with subgoal labeled worked examples
+    Authors:  Lauren Elizabeth Margulieux, Briana B. Morrison, Adrienne Decker
+    Year:     2020
+    Venue:    International Journal of STEM Education
+    Category: 06_Educational_Methods
+    DOI:      10.1186/s40594-020-00222-7
+    Link:     https://doi.org/10.1186/s40594-020-00222-7
+    Free at:  https://stemeducationjournal.springeropen.com/track/pdf/10.1186/s40594-020-00222-7
+    Save as:  Reducing-withdrawal-and-failure-rates-in-introductory-programming-with-subgoal-labeled-worked-examples-Margulieux.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[124] Remedying Education: Evidence from Two Randomized Experiments in India
+    Authors:  Abhijit Banerjee, Shawn Allen Cole, Esther Duflo, Leigh Linden
+    Year:     2007
+    Venue:    The Quarterly Journal of Economics
+    Category: 06_Educational_Methods
+    DOI:      10.1162/qjec.122.3.1235
+    Link:     https://doi.org/10.1162/qjec.122.3.1235
+    Free at:  https://www.nber.org/papers/w11904.pdf
+    Save as:  Remedying-Education-Evidence-from-Two-Randomized-Experiments-in-India-Banerjee.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[125] Solving parsons problems versus fixing and writing code
+    Authors:  Barbara Jane Ericson, Lauren Elizabeth Margulieux, Jochen Rick
+    Year:     2017
+    Venue:    Koli Calling International Conference on Computing Education Research
+    Category: 06_Educational_Methods
+    DOI:      10.1145/3141880.3141895
+    Link:     https://doi.org/10.1145/3141880.3141895
+    Free at:  https://dl.acm.org/doi/pdf/10.1145/3141880.3141895
+    Save as:  Solving-parsons-problems-versus-fixing-and-writing-code-Ericson.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[126] Subgoal-labeled instructional material improves performance and transfer in learning to develop mobile applications
+    Authors:  Lauren Elizabeth Margulieux, Mark Guzdial, Richard Catrambone
+    Year:     2012
+    Venue:    ACM Conference on International Computing Education Research (ICER)
+    Category: 06_Educational_Methods
+    DOI:      10.1145/2361276.2361291
+    Link:     https://doi.org/10.1145/2361276.2361291
+    Free at:  https://dl.acm.org/doi/pdf/10.1145/2361276.2361291
+    Save as:  Subgoal-labeled-instructional-material-improves-performance-and-transfer-in-learning-to-develop-mobile-applications-Margulieux.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[127] Technology's Edge: The Educational Benefits of Computer-Aided Instruction
+    Authors:  Lisa Barrow, Lisa Markman, Cecilia Elena Rouse
+    Year:     2009
+    Venue:    American Economic Journal: Economic Policy
+    Category: 06_Educational_Methods
+    DOI:      10.1257/pol.1.1.52
+    Link:     https://doi.org/10.1257/pol.1.1.52
+    Free at:  https://doi.org/10.2139/ssrn.1083781
+    Save as:  Technologys-Edge-The-Educational-Benefits-of-Computer-Aided-Instruction-Barrow.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[128] The effect of computer-assisted learning on students’ long-term development
+    Authors:  Nicola Bianchi, Yi Lu, Hong Song
+    Year:     2022
+    Venue:    Journal of Development Economics
+    Category: 06_Educational_Methods
+    DOI:      10.1016/j.jdeveco.2022.102919
+    Link:     https://doi.org/10.1016/j.jdeveco.2022.102919
+    Free at:  https://www.nber.org/papers/w28180.pdf
+    Save as:  The-effect-of-computer-assisted-learning-on-students-long-term-development-Bianchi.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[129] The effectiveness of gamification in programming education: Evidence from a meta-analysis
+    Authors:  Zehui Zhan, Luyao He, Yao Tong, Xinya Liang, Shihao Guo, Xixin Lan
+    Year:     2022
+    Venue:    Computers and Education: Artificial Intelligence
+    Category: 06_Educational_Methods
+    DOI:      10.1016/j.caeai.2022.100096
+    Link:     https://doi.org/10.1016/j.caeai.2022.100096
+    Free at:  https://www.sciencedirect.com/science/article/pii/S2666920X22000510/pdf
+    Save as:  The-effectiveness-of-gamification-in-programming-education-Evidence-from-a-meta-analysis-Zhan.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[130] The MOOC pivot
+    Authors:  Justin Reich, José A. Ruipérez-Valiente
+    Year:     2019
+    Venue:    Science
+    Category: 06_Educational_Methods
+    DOI:      10.1126/science.aav7958
+    Link:     https://doi.org/10.1126/science.aav7958
+    Free at:  https://hdl.handle.net/1721.1/136215
+    Save as:  The-MOOC-pivot-Reich.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[131] The Promise of Tutoring for PreK–12 Learning: A Systematic Review and Meta-Analysis of the Experimental Evidence
+    Authors:  Andre Joshua Nickow, Philip Oreopoulos, Vincent Quan
+    Year:     2023
+    Venue:    American Educational Research Journal
+    Category: 06_Educational_Methods
+    DOI:      10.3102/00028312231208687
+    Link:     https://doi.org/10.3102/00028312231208687
+    Free at:  https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=3644077
+    Save as:  The-Promise-of-Tutoring-for-PreK-12-Learning-A-Systematic-Review-and-Meta-Analysis-of-the-Experimental-Evidence-Nickow.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[132] Tutoring in (online) higher education: Experimental evidence
+    Authors:  David Hardt, Markus Nagler, Johannes Rincke
+    Year:     2022
+    Venue:    Economics of Education Review
+    Category: 06_Educational_Methods
+    DOI:      10.1016/j.econedurev.2022.102350
+    Link:     https://doi.org/10.1016/j.econedurev.2022.102350
+    Free at:  https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4031193
+    Save as:  Tutoring-in-online-higher-education-Experimental-evidence-Hardt.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[133] Upgrading Education with Technology: Insights from Experimental Research
+    Authors:  Maya Escueta, Andre Joshua Nickow, Philip Oreopoulos, Vincent Quan
+    Year:     2020
+    Venue:    Journal of Economic Literature
+    Category: 06_Educational_Methods
+    DOI:      10.1257/jel.20191507
+    Link:     https://doi.org/10.1257/jel.20191507
+    Free at:  https://www.aeaweb.org/articles/pdf/doi/10.1257/jel.20191507
+    Save as:  Upgrading-Education-with-Technology-Insights-from-Experimental-Research-Escueta.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[134] Virtual Classrooms: How Online College Courses Affect Student Success
+    Authors:  Eric Bettinger, Lindsay Fox, Susanna Loeb, Eric S. Taylor
+    Year:     2017
+    Venue:    American Economic Review
+    Category: 06_Educational_Methods
+    DOI:      10.1257/aer.20151193
+    Link:     https://doi.org/10.1257/aer.20151193
+    Free at:  https://www.aeaweb.org/articles/pdf/doi/10.1257/aer.20151193
+    Save as:  Virtual-Classrooms-How-Online-College-Courses-Affect-Student-Success-Bettinger.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
+[135] When learning about the real world is better done virtually: A study of substituting computer simulations for laboratory equipment
+    Authors:  Noah D. Finkelstein, Wendy K. Adams, Christopher J. Keller, Patrick B. Kohl, Katherine K. Perkins, Noah S. Podolefsky, Sam Reid, Ron LeMaster
+    Year:     2005
+    Venue:    Physical Review Special Topics - Physics Education Research
+    Category: 06_Educational_Methods
+    DOI:      10.1103/physrevstper.1.010103
+    Link:     https://doi.org/10.1103/physrevstper.1.010103
+    Free at:  https://link.aps.org/pdf/10.1103/PhysRevSTPER.1.010103
+    Save as:  When-learning-about-the-real-world-is-better-done-virtually-A-study-of-substituting-computer-simulations-for-laboratory-equipment-Finkelstein.pdf
+    Reason:   Open access, but the host refused or failed the automated download.
+
